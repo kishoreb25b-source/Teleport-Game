@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TELEPORT DASH</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+    <!-- 1. Name Entry -->
+    <div id="screen-name" class="screen active">
+        <div class="card">
+            <h1>TELEPORT DASH</h1>
+            <form id="name-form">
+                <input type="text" id="player-name-input" placeholder="Enter your name" maxlength="16" required />
+                <button type="submit" class="btn">ENTER</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 2. Dashboard -->
+    <div id="screen-dashboard" class="screen">
+        <div class="card">
+            <p>Welcome, <span id="display-player-name">Player</span></p>
+            <h1>TELEPORT DASH</h1>
+            <button id="btn-start-game" class="btn">START GAME</button>
+            <button id="btn-sound-toggle" class="btn">SOUND: ON</button>
+            <p class="hint">Move: A/D or Arrows | Jump: Space/Up | Dash: Shift | Teleport: E | Pause: Esc</p>
+        </div>
+    </div>
+
+    <!-- 3. Level Selection -->
+    <div id="screen-levels" class="screen">
+        <div class="card">
+            <h2>SELECT LEVEL</h2>
+            <div id="level-grid"></div>
+            <button id="btn-back-dashboard" class="btn">BACK</button>
+        </div>
+    </div>
+
+    <!-- 4. Game Screen -->
+    <div id="screen-game" class="screen">
+        <div class="hud">
+            <span id="hud-level-name">Level 1</span>
+            <span id="hud-player-name">Player</span>
+            <button id="btn-pause" class="btn">PAUSE</button>
+        </div>
+        <div class="canvas-box">
+            <canvas id="game-canvas" width="960" height="540"></canvas>
+
+            <div id="overlay-pause" class="overlay hidden">
+                <h2>PAUSED</h2>
+                <button id="btn-resume" class="btn">RESUME</button>
+                <button id="btn-restart-pause" class="btn">RESTART</button>
+                <button id="btn-quit-pause" class="btn">LEVELS</button>
+            </div>
+
+            <div id="overlay-win" class="overlay hidden">
+                <h2>LEVEL COMPLETE!</h2>
+                <button id="btn-next-level" class="btn">NEXT LEVEL</button>
+                <button id="btn-replay-win" class="btn">REPLAY</button>
+                <button id="btn-quit-win" class="btn">LEVELS</button>
+            </div>
+
+            <div id="overlay-lose" class="overlay hidden">
+                <h2>CRASHED!</h2>
+                <button id="btn-retry" class="btn">TRY AGAIN</button>
+                <button id="btn-quit-lose" class="btn">LEVELS</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/input.js"></script>
+    <script src="js/audio.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/levels.js"></script>
+    <script src="js/renderer.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
