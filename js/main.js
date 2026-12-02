@@ -140,7 +140,6 @@ function loop(now) {
 
   if (gameState === 'PLAYING' && currentLevel && player) {
     const actions = {
-      jump: consumePress(['Space']),
       dash: consumePress(['ShiftLeft', 'ShiftRight']),
       teleport: consumePress(['KeyE']),
     };

@@ -71,14 +71,6 @@ export function updatePlayer(player, dt, actions, obstacles) {
     }
   }
 
-  // Jump (Space)
-  if (actions.jump && player.grounded) {
-    const jumpStrength = 560;
-    player.vy = player.surface === 'floor' ? -jumpStrength : jumpStrength;
-    player.grounded = false;
-    playJump();
-  }
-
   // Automatic forward running
   const speedMultiplier = player.dashTimer > 0 ? 1.85 : 1;
   player.x += player.baseSpeed * speedMultiplier * dt;
