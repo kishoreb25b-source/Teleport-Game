@@ -10,11 +10,29 @@
 
 <body>
   <div id="app">
-    <section id="screen-menu" class="screen active">
+    <section id="screen-profile" class="screen">
       <h1 class="game-title">TELEPORT DASH</h1>
+      <p class="subtitle">Welcome, Ninja! Enter your name to begin.</p>
+      <form id="form-profile" class="menu-actions">
+        <input
+          id="input-player-name"
+          class="input-name"
+          type="text"
+          maxlength="16"
+          placeholder="Ninja Name"
+          autocomplete="off"
+        />
+        <button type="submit" class="btn btn-primary">Save &amp; Continue</button>
+      </form>
+    </section>
+
+    <section id="screen-menu" class="screen">
+      <h1 class="game-title">TELEPORT DASH</h1>
+      <p class="player-badge">Player: <span id="menu-player-name">Ninja</span></p>
       <p class="subtitle">Space: Jump &nbsp;|&nbsp; Shift: Dash &nbsp;|&nbsp; E: Teleport</p>
       <div class="menu-actions">
         <button id="btn-play" class="btn btn-primary">Play</button>
+        <button id="btn-change-name" class="btn btn-secondary">Change Name</button>
         <button id="btn-sound-menu" class="btn btn-secondary">Sound: ON</button>
       </div>
     </section>
@@ -37,6 +55,7 @@
 
     <section id="screen-game" class="screen">
       <div class="hud">
+        <span id="hud-player-name" class="hud-player">Ninja</span>
         <span id="hud-level-name">Level 1 – Easy</span>
         <div class="hud-stats">
           <span id="hud-score">Score: 0</span>

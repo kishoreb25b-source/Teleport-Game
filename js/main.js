@@ -4,7 +4,10 @@ import { initInput, consumePress, clearInput } from './input.js';
 import { setMuted, isMuted, playHit, playWin } from './audio.js';
 import { renderGame } from './renderer.js';
 
+const PROFILE_KEY = 'teleport_dash_player_name';
+
 const screens = {
+  profile: document.getElementById('screen-profile'),
   menu: document.getElementById('screen-menu'),
   difficulty: document.getElementById('screen-difficulty'),
   levels: document.getElementById('screen-levels'),
@@ -20,7 +23,11 @@ const overlays = {
 const canvas = document.getElementById('game-canvas');
 const ctx = canvas.getContext('2d');
 
+const hudPlayerName = document.getElementById('hud-player-name');
 const hudLevelName = document.getElementById('hud-level-name');
+const menuPlayerName = document.getElementById('menu-player-name');
+const inputPlayerName = document.getElementById('input-player-name');
+const formProfile = document.getElementById('form-profile');
 const hudScore = document.getElementById('hud-score');
 const hudTimer = document.getElementById('hud-timer');
 const winStats = document.getElementById('win-stats');
@@ -169,8 +176,43 @@ function loop(now) {
   animationId = requestAnimationFrame(loop);
 }
 
+function applyPlayerName(name) {
+  const clean = (name || '').trim() || 'Ninja';
+  menuPlayerName.textContent = clean;
+  hudPlayerName.textContent = clean;
+  inputPlayerName.value = clean === 'Ninja' ? '' : clean;
+  return clean;
+}
+
+function initProfile() {
+  const saved = localStorage.getItem(PROFILE_KEY);
+  if (saved && saved.trim()) {
+    applyPlayerName(saved);
+    showScreen('menu');
+  } else {
+    applyPlayerName('Ninja');
+    showScreen('profile');
+  }
+}
+
 // Wire UI
 initInput();
+initProfile();
+
+formProfile.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const clean = applyPlayerName(inputPlayerName.value);
+  localStorage.setItem(PROFILE_KEY, clean);
+  showScreen('menu');
+});
+
+document.getElementById('btn-change-name').addEventListener('click', () => {
+  const saved = localStorage.getItem(PROFILE_KEY) || '';
+  inputPlayerName.value = saved === 'Ninja' ? '' : saved;
+  showScreen('profile');
+  inputPlayerName.focus();
+});
+
 document.getElementById('btn-play').addEventListener('click', () => showScreen('difficulty'));
 btnSoundMenu.addEventListener('click', toggleSound);
 btnSoundGame.addEventListener('click', toggleSound);
