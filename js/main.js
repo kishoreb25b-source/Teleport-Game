@@ -1,7 +1,7 @@
 import { LEVELS, getLevelsByDifficulty, getObstacleRect } from './levels.js';
 import { createPlayer, updatePlayer, rectsOverlap } from './player.js';
 import { initInput, consumePress, clearInput } from './input.js';
-import { setMuted, isMuted, playHit, playWin } from './audio.js';
+import { initAudio, setMuted, isMuted, playHit, playGameOver, playWin, playMenuClick } from './audio.js';
 import { renderGame } from './renderer.js';
 
 const PROFILE_KEY = 'teleport_dash_player_name';
@@ -157,6 +157,7 @@ function loop(now) {
     if (hit) {
       gameState = 'LOSE';
       playHit();
+      playGameOver();
       overlays.lose.classList.add('active');
     } else if (player.x >= currentLevel.goalX) {
       gameState = 'WIN';
@@ -187,12 +188,21 @@ function applyPlayerName(name) {
 function initProfile() {
   const saved = localStorage.getItem(PROFILE_KEY);
   applyPlayerName(saved || 'Ninja');
+  inputPlayerName.value = '';
   showScreen('profile');
 }
 
 // Wire UI
 initInput();
+initAudio();
+const initialSoundLabel = `Sound: ${isMuted() ? 'OFF' : 'ON'}`;
+btnSoundSettings.textContent = initialSoundLabel;
+btnSoundGame.textContent = initialSoundLabel;
 initProfile();
+
+document.querySelectorAll('.btn').forEach((btn) => {
+  btn.addEventListener('click', () => playMenuClick());
+});
 
 formProfile.addEventListener('submit', (e) => {
   e.preventDefault();

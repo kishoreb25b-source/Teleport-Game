@@ -1,3 +1,5 @@
+const SOUND_KEY = 'teleport_dash_muted';
+
 let ctx = null;
 let muted = false;
 
@@ -36,30 +38,39 @@ function playTone(freq, duration, type = 'sine', volume = 0.14, slideTo = null) 
   osc.stop(now + duration);
 }
 
+export function initAudio() {
+  muted = localStorage.getItem(SOUND_KEY) === 'true';
+}
+
 export function setMuted(value) {
-  muted = value;
+  muted = Boolean(value);
+  localStorage.setItem(SOUND_KEY, String(muted));
 }
 
 export function isMuted() {
   return muted;
 }
 
-export function playJump() {
-  playTone(320, 0.12, 'square', 0.1, 560);
+export function playMenuClick() {
+  playTone(520, 0.05, 'sine', 0.08, 680);
 }
 
 export function playDash() {
-  playTone(220, 0.14, 'sawtooth', 0.1, 440);
+  playTone(260, 0.15, 'sawtooth', 0.1, 520);
 }
 
 export function playTeleport() {
-  playTone(680, 0.16, 'triangle', 0.15, 240);
+  playTone(760, 0.16, 'triangle', 0.14, 240);
 }
 
 export function playHit() {
-  playTone(140, 0.24, 'sawtooth', 0.16, 55);
+  playTone(150, 0.18, 'sawtooth', 0.15, 65);
+}
+
+export function playGameOver() {
+  playTone(220, 0.35, 'triangle', 0.14, 90);
 }
 
 export function playWin() {
-  playTone(523, 0.12, 'triangle', 0.14, 784);
+  playTone(523, 0.14, 'triangle', 0.14, 784);
 }

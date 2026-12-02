@@ -1,0 +1,24 @@
+# Teleport Dash – Phase Log
+
+## Phase 1 – Automatic Running and Basic Teleport
+- **Files:** `index.html`, `css/styles.css`, `js/input.js`, `js/audio.js`, `js/levels.js`, `js/player.js`, `js/renderer.js`, `js/main.js`
+- **Summary:** Built the 2D side-scrolling ninja runner with automatic forward running, `Shift` dash, `E` wall-to-wall teleport (floor ↔ ceiling) with obstacle/bounds validation and visual effect, 5 levels, HUD, pause/restart, and win/lose overlays.
+
+## Phase 2 – Project Architecture Inspection & Documentation
+- **Summary:** Inspected all 8 source files (723 lines total), verified clean ES module communication (`main.js` coordinating `input.js`, `player.js`, `levels.js`, `renderer.js`, `audio.js`), and confirmed zero duplicate/unused code.
+
+## Phase 3 – Player Profile & Name Persistence
+- **Files:** `index.html`, `css/styles.css`, `js/main.js`
+- **Summary:** Added `#screen-profile` for entering a ninja name, `localStorage` persistence (`teleport_dash_player_name`), and displaying the player name on the main menu and in-game HUD.
+
+## Phase 4 – Simple Space-Themed Game Menu
+- **Files:** `index.html`, `css/styles.css`, `js/main.js`
+- **Summary:** Added dark blue/purple CSS space background with stars and planet glows, 3-button main menu (`PLAY`, `LEVEL SELECT`, `SETTINGS`), and `#screen-settings` with Sound ON/OFF.
+
+## Phase 5 – Space Background and Gameplay Visuals
+- **Files:** `js/renderer.js`, `js/player.js`, `js/main.js`
+- **Summary:** Added parallax stars, distant planets, and neon-trimmed floor/ceiling surfaces; removed `Space` jump so gameplay focuses strictly on `E` teleport and `Shift` dash.
+
+## Phase 6 – Game Audio System
+- **Files:** `js/audio.js`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Summary:** Added Web Audio API SFX (teleport, dash, collision, game over, win, menu click) and `localStorage` persistence (`teleport_dash_muted`) for Sound ON/OFF.

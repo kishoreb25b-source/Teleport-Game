@@ -1,5 +1,5 @@
 import { FLOOR_Y, CEILING_Y, getObstacleRect } from './levels.js';
-import { playJump, playDash, playTeleport } from './audio.js';
+import { playDash, playTeleport } from './audio.js';
 
 export function rectsOverlap(a, b) {
   return (
