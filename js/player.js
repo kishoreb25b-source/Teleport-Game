@@ -88,14 +88,24 @@ export function updatePlayer(player, dt, actions, obstacles) {
   player.vy += (player.surface === 'floor' ? gravity : -gravity) * dt;
   player.y += player.vy * dt;
 
-  // Surface attachment
-  if (player.surface === 'floor' && player.y >= FLOOR_Y - player.h) {
-    player.y = FLOOR_Y - player.h;
+  // Surface boundary clamping & contact detection
+  clampToSurface(player);
+}
+
+function clampToSurface(player) {
+  const minY = CEILING_Y;
+  const maxY = FLOOR_Y - player.h;
+
+  if (player.surface === 'floor' && player.y >= maxY) {
+    player.y = maxY;
     player.vy = 0;
     player.grounded = true;
-  } else if (player.surface === 'ceiling' && player.y <= CEILING_Y) {
-    player.y = CEILING_Y;
+  } else if (player.surface === 'ceiling' && player.y <= minY) {
+    player.y = minY;
     player.vy = 0;
     player.grounded = true;
+  } else {
+    player.y = Math.max(minY, Math.min(maxY, player.y));
+    player.grounded = false;
   }
 }
