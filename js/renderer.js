@@ -90,7 +90,7 @@ export function renderGame(ctx, canvas, state) {
     ctx.stroke();
   }
 
-  // Ninja player
+  // Futuristic Runner character
   const px = player.x - cameraX;
   if (player.dashTimer > 0) {
     ctx.fillStyle = 'rgba(56, 189, 248, 0.28)';
@@ -98,16 +98,78 @@ export function renderGame(ctx, canvas, state) {
     ctx.fillStyle = 'rgba(56, 189, 248, 0.14)';
     ctx.fillRect(px - 40, player.y + 8, player.w, player.h - 16);
   }
-  ctx.fillStyle = player.dashTimer > 0 ? '#38bdf8' : '#5eead4';
-  ctx.fillRect(px, player.y, player.w, player.h);
-  ctx.strokeStyle = '#ffffff';
-  ctx.lineWidth = 1.5;
-  ctx.strokeRect(px, player.y, player.w, player.h);
+  drawRunner(ctx, px, player);
+}
 
-  // Ninja headband & eye indicator
-  const eyeY = player.surface === 'floor' ? player.y + 10 : player.y + player.h - 16;
-  ctx.fillStyle = '#0f172a';
-  ctx.fillRect(px + 4, eyeY, player.w - 8, 6);
-  ctx.fillStyle = '#f8fafc';
-  ctx.fillRect(px + player.w - 11, eyeY + 1, 5, 4);
+function drawRunner(ctx, px, player) {
+  const cx = px + player.w / 2;
+  const cy = player.y + player.h / 2;
+  const stride = Math.sin(player.x * 0.08);
+  const legSwing = stride * 6;
+  const armSwing = -stride * 5;
+  const accent = player.dashTimer > 0 ? '#38bdf8' : '#5eead4';
+
+  ctx.save();
+  ctx.translate(cx, cy);
+  if (player.surface === 'ceiling') {
+    ctx.scale(1, -1);
+  }
+
+  // Back arm
+  ctx.strokeStyle = '#4f46e5';
+  ctx.lineWidth = 4;
+  ctx.lineCap = 'round';
+  ctx.beginPath();
+  ctx.moveTo(0, -4);
+  ctx.lineTo(-4 - armSwing, 6);
+  ctx.stroke();
+
+  // Legs
+  ctx.strokeStyle = '#312e81';
+  ctx.lineWidth = 5;
+  ctx.beginPath();
+  ctx.moveTo(-2, 8);
+  ctx.lineTo(-4 + legSwing, 20);
+  ctx.moveTo(2, 8);
+  ctx.lineTo(4 - legSwing, 20);
+  ctx.stroke();
+
+  // Cyan boot accents
+  ctx.fillStyle = accent;
+  ctx.fillRect(-6 + legSwing, 18, 6, 4);
+  ctx.fillRect(2 - legSwing, 18, 6, 4);
+
+  // Sci-fi torso
+  ctx.fillStyle = '#1e1b4b';
+  ctx.strokeStyle = '#6366f1';
+  ctx.lineWidth = 1.5;
+  ctx.fillRect(-8, -7, 16, 16);
+  ctx.strokeRect(-8, -7, 16, 16);
+
+  // Glowing chest stripe
+  ctx.fillStyle = accent;
+  ctx.fillRect(-3, -3, 6, 8);
+
+  // Front arm
+  ctx.strokeStyle = '#818cf8';
+  ctx.lineWidth = 4;
+  ctx.beginPath();
+  ctx.moveTo(2, -4);
+  ctx.lineTo(5 + armSwing, 6);
+  ctx.stroke();
+
+  // Helmet
+  ctx.fillStyle = '#1e293b';
+  ctx.strokeStyle = '#818cf8';
+  ctx.lineWidth = 1.5;
+  ctx.beginPath();
+  ctx.arc(0, -14, 8, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.stroke();
+
+  // Glowing visor
+  ctx.fillStyle = accent;
+  ctx.fillRect(0, -17, 8, 5);
+
+  ctx.restore();
 }

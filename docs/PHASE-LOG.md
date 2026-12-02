@@ -41,6 +41,18 @@
   - Verified `js/renderer.js` syntax and exports, and confirmed no jump functionality, new obstacles, or breaking changes were introduced.
 - **Remaining Issues:** None known.
 
+## Phase 10 – Futuristic Runner Character Design
+- **Files Inspected:** `js/renderer.js`, `js/player.js`, `js/main.js`
+- **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
+- **Character Design & Animation Changes:**
+  - Replaced the placeholder ninja rectangle with `drawRunner()` in `js/renderer.js`.
+  - Designed a human-like futuristic sci-fi runner with helmet, glowing cyan visor, dark blue/purple running suit, chest core, arms, and legs with cyan boot accents.
+  - Added distance-based running animation (`Math.sin(player.x * 0.08)`) for arms and legs, and automatic vertical flip (`ctx.scale(1, -1)`) when running on the ceiling.
+  - Preserved dash trail and teleport beam/ring effects.
+- **Tests Performed & Actual Results:**
+  - Verified `drawRunner()` uses existing `player.x`, `player.y`, `player.w`, `player.h`, `player.surface`, and `player.dashTimer` without altering movement, collision, or controls.
+- **Remaining Issues:** None known.
+
 ## Phase 7 – Level Selection System
 - **Files Inspected:** `index.html`, `css/styles.css`, `js/main.js`, `js/levels.js`
 - **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
@@ -52,6 +64,18 @@
 - **Tests Performed & Actual Results:**
   - Verified all DOM IDs (`#screen-levels`, `#level-list`, `#btn-back-to-menu-from-levels`) match between `index.html` and `js/main.js`.
   - Verified existing `LEVELS` data, `E` teleport, `Shift` dash, and audio remain intact.
+- **Remaining Issues:** None known.
+
+## Phase 10 – Futuristic Runner Character Design
+- **Files Inspected:** `js/renderer.js`, `js/player.js`, `js/main.js`
+- **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
+- **Character Design & Animation Changes:**
+  - Replaced the placeholder ninja rectangle with `drawRunner()` in `js/renderer.js`.
+  - Designed a human-like futuristic sci-fi runner with helmet, glowing cyan visor, dark blue/purple running suit, chest core, arms, and legs with cyan boot accents.
+  - Added distance-based running animation (`Math.sin(player.x * 0.08)`) for arms and legs, and automatic vertical flip (`ctx.scale(1, -1)`) when running on the ceiling.
+  - Preserved dash trail and teleport beam/ring effects.
+- **Tests Performed & Actual Results:**
+  - Verified `drawRunner()` uses existing `player.x`, `player.y`, `player.w`, `player.h`, `player.surface`, and `player.dashTimer` without altering movement, collision, or controls.
 - **Remaining Issues:** None known.
 
 ## Phase 8 – Persistent Player Progression
