@@ -200,3 +200,47 @@ h2 {
   color: #facc15;
   font-weight: 600;
 }
+
+.level-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 14px;
+  width: 100%;
+  max-width: 600px;
+}
+
+.level-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 16px 12px;
+  border-radius: 10px;
+  border: 1px solid #38bdf8;
+  background: rgba(15, 23, 42, 0.88);
+  color: #f8fafc;
+  cursor: pointer;
+  transition: transform 0.12s ease, border-color 0.15s ease;
+}
+
+.level-card:hover:not(:disabled) {
+  transform: translateY(-2px);
+  border-color: #5eead4;
+}
+
+.level-card:disabled {
+  border-color: #334155;
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.level-card-num {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #5eead4;
+}
+
+.level-card-name {
+  font-size: 0.85rem;
+  color: #cbd5e1;
+}

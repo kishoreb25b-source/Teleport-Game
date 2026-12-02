@@ -29,3 +29,16 @@
 - Verified zero `jump` references remain; controls are strictly `E` (Teleport) and `Shift` (Dash).
 - Verified player-name input starts empty and saved names persist in `localStorage` without hardcoded names.
 - Verified Sound ON/OFF persists in `localStorage`.
+
+## Phase 7 – Level Selection System
+- **Files Inspected:** `index.html`, `css/styles.css`, `js/main.js`, `js/levels.js`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Features Implemented:**
+  - Responsive space-themed `.level-grid` displaying all 5 levels as `.level-card` elements.
+  - Each card shows the level number (`Level 1`–`Level 5`), level name, and `Unlocked` / `🔒 Locked` status.
+  - Clicking an unlocked level starts that level; locked levels are disabled.
+  - **LEVEL SELECT** on the main menu opens `#screen-levels` directly, and **Back** returns to the main menu.
+- **Tests Performed & Actual Results:**
+  - Verified all DOM IDs (`#screen-levels`, `#level-list`, `#btn-back-to-menu-from-levels`) match between `index.html` and `js/main.js`.
+  - Verified existing `LEVELS` data, `E` teleport, `Shift` dash, and audio remain intact.
+- **Remaining Issues:** None known.
