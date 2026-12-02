@@ -52,17 +52,20 @@ export function renderGame(ctx, canvas, state) {
   ctx.fillStyle = '#38bdf8';
   ctx.fillRect(0, FLOOR_Y, canvas.width, 4);
 
-  // Obstacles
+  // Obstacles (futuristic neon energy barriers)
   level.obstacles.forEach((obs) => {
     const r = getObstacleRect(obs);
     const sx = r.x - cameraX;
     if (sx + r.w < -20 || sx > canvas.width + 20) return;
 
-    ctx.fillStyle = '#ef4444';
+    ctx.fillStyle = '#450a0a';
     ctx.fillRect(sx, r.y, r.w, r.h);
-    ctx.strokeStyle = '#fecaca';
-    ctx.lineWidth = 2;
+    ctx.strokeStyle = '#ef4444';
+    ctx.lineWidth = 2.5;
     ctx.strokeRect(sx, r.y, r.w, r.h);
+
+    ctx.fillStyle = '#fca5a5';
+    ctx.fillRect(sx + r.w / 2 - 2, r.y + 6, 4, r.h - 12);
   });
 
   // Goal gate
