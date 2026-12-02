@@ -163,3 +163,21 @@ export function markLevelCompleted(levelId, score = 0) {
   loadProgress();
   return data;
 }
+
+export function getBestScore(levelId) {
+  const data = loadProgress();
+  return data.bestScores[levelId] || 0;
+}
+
+export function updateBestScore(levelId, score) {
+  const data = loadProgress();
+  if (!data.bestScores[levelId] || score > data.bestScores[levelId]) {
+    data.bestScores[levelId] = score;
+    try {
+      localStorage.setItem(PROGRESS_KEY, JSON.stringify(data));
+    } catch {
+      // Ignore storage quota errors
+    }
+  }
+  return data.bestScores[levelId] || 0;
+}

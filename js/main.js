@@ -1,4 +1,4 @@
-import { LEVELS, getObstacleRect, loadProgress, markLevelCompleted } from './levels.js';
+import { LEVELS, getObstacleRect, loadProgress, markLevelCompleted, getBestScore, updateBestScore } from './levels.js';
 import { createPlayer, updatePlayer, rectsOverlap } from './player.js';
 import { initInput, consumePress, isHeld, clearInput } from './input.js';
 import { initAudio, setMuted, isMuted, startAmbience, stopAmbience, playHit, playGameOver, playWin, playMenuClick, playJumpscare } from './audio.js';
@@ -31,10 +31,12 @@ const menuPlayerName = document.getElementById('menu-player-name');
 const inputPlayerName = document.getElementById('input-player-name');
 const formProfile = document.getElementById('form-profile');
 const hudScore = document.getElementById('hud-score');
+const hudBestScore = document.getElementById('hud-best-score');
 const hudTimer = document.getElementById('hud-timer');
 const hudTeleportLabel = document.getElementById('hud-teleport-label');
 const hudTeleportFill = document.getElementById('hud-teleport-fill');
 const winStats = document.getElementById('win-stats');
+const loseStats = document.getElementById('lose-stats');
 const levelList = document.getElementById('level-list');
 const levelProgress = document.getElementById('level-progress');
 const btnSoundSettings = document.getElementById('btn-sound-settings');
@@ -121,6 +123,7 @@ function startLevel(level) {
 
   hudLevelName.textContent = level.name;
   hudScore.textContent = 'Score: 0';
+  hudBestScore.textContent = `Best: ${getBestScore(level.id)}`;
   hudTimer.textContent = 'Time: 0.0s';
   updateTeleportHud(0);
   hideOverlays();
@@ -180,7 +183,7 @@ function loop(now) {
     updatePlayer(player, dt, actions, currentLevel.obstacles);
     cameraX = Math.max(0, player.x - 180);
     elapsed += dt;
-    score = Math.floor(player.x / 10);
+    score = Math.floor(player.x / 10 + elapsed * 10);
 
     hudScore.textContent = `Score: ${score}`;
     hudTimer.textContent = `Time: ${elapsed.toFixed(1)}s`;
@@ -197,6 +200,9 @@ function loop(now) {
           gameState = 'LOSE';
           playHit();
           playGameOver();
+          const best = updateBestScore(currentLevel.id, score);
+          hudBestScore.textContent = `Best: ${best}`;
+          loseStats.textContent = `Score: ${score} | Time: ${elapsed.toFixed(1)}s`;
           overlays.lose.classList.add('active');
         }
       }
@@ -223,11 +229,15 @@ function loop(now) {
       gameState = 'LOSE';
       playHit();
       playGameOver();
+      const best = updateBestScore(currentLevel.id, score);
+      hudBestScore.textContent = `Best: ${best}`;
+      loseStats.textContent = `Score: ${score} | Time: ${elapsed.toFixed(1)}s`;
       overlays.lose.classList.add('active');
     } else if (player.x >= currentLevel.goalX) {
       gameState = 'WIN';
       playWin();
       markLevelCompleted(currentLevel.id, score);
+      hudBestScore.textContent = `Best: ${getBestScore(currentLevel.id)}`;
       const next = LEVELS.find((l) => l.id === currentLevel.id + 1);
       winStats.textContent = `Score: ${score} | Time: ${elapsed.toFixed(1)}s`;
       document.getElementById('btn-next-level').style.display = next ? 'block' : 'none';
