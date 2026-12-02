@@ -1,7 +1,7 @@
 import { LEVELS, getObstacleRect, loadProgress, markLevelCompleted } from './levels.js';
 import { createPlayer, updatePlayer, rectsOverlap } from './player.js';
 import { initInput, consumePress, isHeld, clearInput } from './input.js';
-import { initAudio, setMuted, isMuted, playHit, playGameOver, playWin, playMenuClick, playJumpscare } from './audio.js';
+import { initAudio, setMuted, isMuted, startAmbience, stopAmbience, playHit, playGameOver, playWin, playMenuClick, playJumpscare } from './audio.js';
 import { renderGame } from './renderer.js';
 
 const PROFILE_KEY = 'teleport_dash_player_name';
@@ -125,6 +125,7 @@ function startLevel(level) {
   updateTeleportHud(0);
   hideOverlays();
   clearInput();
+  startAmbience();
   showScreen('game');
 
   if (!animationId) {
@@ -153,6 +154,7 @@ function restartLevel() {
 
 function stopToLevels() {
   gameState = 'MENU';
+  stopAmbience();
   hideOverlays();
   openLevelSelect();
 }
@@ -210,7 +212,7 @@ function loop(now) {
             startSurface: player.surface,
             timer: 1.0,
           };
-          playJumpscare();
+          playJumpscare(Boolean(scare.moving));
         }
       });
     }
