@@ -73,25 +73,59 @@ export function renderGame(ctx, canvas, state) {
   ctx.lineWidth = 2;
   ctx.strokeRect(goalScreenX, CEILING_Y, 44, FLOOR_Y - CEILING_Y);
 
-  // Teleport visual effect
+  // Teleport visual effect (beam + departure & arrival rings)
   if (player.teleportEffect) {
     const fx = player.teleportEffect;
     const sx = fx.x - cameraX;
+    const progress = 1 - Math.max(0, fx.timer / 0.22);
     const alpha = Math.max(0, fx.timer / 0.22);
-    ctx.strokeStyle = `rgba(94, 234, 212, ${alpha})`;
-    ctx.lineWidth = 4;
+
+    ctx.save();
+    // Purple outer beam + cyan core
+    ctx.strokeStyle = `rgba(168, 85, 247, ${alpha * 0.65})`;
+    ctx.lineWidth = 8;
     ctx.beginPath();
     ctx.moveTo(sx, fx.fromY);
     ctx.lineTo(sx, fx.toY);
     ctx.stroke();
 
+    ctx.strokeStyle = `rgba(94, 234, 212, ${alpha})`;
+    ctx.lineWidth = 3;
     ctx.beginPath();
-    ctx.arc(sx, fx.toY, 24 * (1 - alpha) + 8, 0, Math.PI * 2);
+    ctx.moveTo(sx, fx.fromY);
+    ctx.lineTo(sx, fx.toY);
     ctx.stroke();
+
+    // Departure ring (purple)
+    ctx.strokeStyle = `rgba(192, 132, 252, ${alpha})`;
+    ctx.lineWidth = 2.5;
+    ctx.beginPath();
+    ctx.arc(sx, fx.fromY, 10 + progress * 22, 0, Math.PI * 2);
+    ctx.stroke();
+
+    // Arrival ring (cyan)
+    ctx.strokeStyle = `rgba(94, 234, 212, ${alpha})`;
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.arc(sx, fx.toY, 26 - progress * 14, 0, Math.PI * 2);
+    ctx.stroke();
+    ctx.restore();
   }
 
   // Futuristic Runner character
   const px = player.x - cameraX;
+  if (player.teleportEffect) {
+    const alpha = Math.max(0, player.teleportEffect.timer / 0.22);
+    ctx.save();
+    ctx.strokeStyle = `rgba(168, 85, 247, ${alpha * 0.85})`;
+    ctx.fillStyle = `rgba(94, 234, 212, ${alpha * 0.28})`;
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.arc(px + player.w / 2, player.y + player.h / 2, 26, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+    ctx.restore();
+  }
   if (player.dashTimer > 0) {
     ctx.fillStyle = 'rgba(56, 189, 248, 0.28)';
     ctx.fillRect(px - 22, player.y + 4, player.w, player.h - 8);
