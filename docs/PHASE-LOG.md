@@ -41,6 +41,19 @@
   - Verified `js/renderer.js` syntax and exports, and confirmed no jump functionality, new obstacles, or breaking changes were introduced.
 - **Remaining Issues:** None known.
 
+## Phase 11 – Keyboard Controls
+- **Files Inspected:** `js/input.js`, `js/player.js`, `js/main.js`, `js/renderer.js`
+- **Files Modified:** `js/input.js`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Input Handling Changes:**
+  - Added `held` key tracking with `keyup` release in `js/input.js` so `E` (teleport) and `ShiftLeft`/`ShiftRight` (dash) cannot repeatedly fire while held.
+  - Added `INPUT`/`TEXTAREA` guard so typing in the player-name field never triggers gameplay controls.
+  - Added `window.blur` and `document.visibilitychange` listeners to clear pressed/held keys when focus is lost.
+  - Added `clearInput()` on `pauseGame()` so buffered keys do not fire on resume.
+- **Tests Performed & Actual Results:**
+  - Verified `E` and `ShiftLeft`/`ShiftRight` are only consumed when `gameState === 'PLAYING'`.
+  - Verified no Space/jump functionality or duplicate input systems exist.
+- **Remaining Issues:** None known.
+
 ## Phase 10 – Futuristic Runner Character Design
 - **Files Inspected:** `js/renderer.js`, `js/player.js`, `js/main.js`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -51,6 +64,19 @@
   - Preserved dash trail and teleport beam/ring effects.
 - **Tests Performed & Actual Results:**
   - Verified `drawRunner()` uses existing `player.x`, `player.y`, `player.w`, `player.h`, `player.surface`, and `player.dashTimer` without altering movement, collision, or controls.
+- **Remaining Issues:** None known.
+
+## Phase 11 – Keyboard Controls
+- **Files Inspected:** `js/input.js`, `js/player.js`, `js/main.js`, `js/renderer.js`
+- **Files Modified:** `js/input.js`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Input Handling Changes:**
+  - Added `held` key tracking with `keyup` release in `js/input.js` so `E` (teleport) and `ShiftLeft`/`ShiftRight` (dash) cannot repeatedly fire while held.
+  - Added `INPUT`/`TEXTAREA` guard so typing in the player-name field never triggers gameplay controls.
+  - Added `window.blur` and `document.visibilitychange` listeners to clear pressed/held keys when focus is lost.
+  - Added `clearInput()` on `pauseGame()` so buffered keys do not fire on resume.
+- **Tests Performed & Actual Results:**
+  - Verified `E` and `ShiftLeft`/`ShiftRight` are only consumed when `gameState === 'PLAYING'`.
+  - Verified no Space/jump functionality or duplicate input systems exist.
 - **Remaining Issues:** None known.
 
 ## Phase 7 – Level Selection System
@@ -66,6 +92,19 @@
   - Verified existing `LEVELS` data, `E` teleport, `Shift` dash, and audio remain intact.
 - **Remaining Issues:** None known.
 
+## Phase 11 – Keyboard Controls
+- **Files Inspected:** `js/input.js`, `js/player.js`, `js/main.js`, `js/renderer.js`
+- **Files Modified:** `js/input.js`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Input Handling Changes:**
+  - Added `held` key tracking with `keyup` release in `js/input.js` so `E` (teleport) and `ShiftLeft`/`ShiftRight` (dash) cannot repeatedly fire while held.
+  - Added `INPUT`/`TEXTAREA` guard so typing in the player-name field never triggers gameplay controls.
+  - Added `window.blur` and `document.visibilitychange` listeners to clear pressed/held keys when focus is lost.
+  - Added `clearInput()` on `pauseGame()` so buffered keys do not fire on resume.
+- **Tests Performed & Actual Results:**
+  - Verified `E` and `ShiftLeft`/`ShiftRight` are only consumed when `gameState === 'PLAYING'`.
+  - Verified no Space/jump functionality or duplicate input systems exist.
+- **Remaining Issues:** None known.
+
 ## Phase 10 – Futuristic Runner Character Design
 - **Files Inspected:** `js/renderer.js`, `js/player.js`, `js/main.js`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -76,6 +115,19 @@
   - Preserved dash trail and teleport beam/ring effects.
 - **Tests Performed & Actual Results:**
   - Verified `drawRunner()` uses existing `player.x`, `player.y`, `player.w`, `player.h`, `player.surface`, and `player.dashTimer` without altering movement, collision, or controls.
+- **Remaining Issues:** None known.
+
+## Phase 11 – Keyboard Controls
+- **Files Inspected:** `js/input.js`, `js/player.js`, `js/main.js`, `js/renderer.js`
+- **Files Modified:** `js/input.js`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Input Handling Changes:**
+  - Added `held` key tracking with `keyup` release in `js/input.js` so `E` (teleport) and `ShiftLeft`/`ShiftRight` (dash) cannot repeatedly fire while held.
+  - Added `INPUT`/`TEXTAREA` guard so typing in the player-name field never triggers gameplay controls.
+  - Added `window.blur` and `document.visibilitychange` listeners to clear pressed/held keys when focus is lost.
+  - Added `clearInput()` on `pauseGame()` so buffered keys do not fire on resume.
+- **Tests Performed & Actual Results:**
+  - Verified `E` and `ShiftLeft`/`ShiftRight` are only consumed when `gameState === 'PLAYING'`.
+  - Verified no Space/jump functionality or duplicate input systems exist.
 - **Remaining Issues:** None known.
 
 ## Phase 8 – Persistent Player Progression

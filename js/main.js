@@ -117,6 +117,7 @@ function startLevel(level) {
 function pauseGame() {
   if (gameState !== 'PLAYING') return;
   gameState = 'PAUSED';
+  clearInput();
   overlays.pause.classList.add('active');
 }
 
