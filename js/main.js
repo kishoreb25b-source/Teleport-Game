@@ -1,10 +1,11 @@
 import { LEVELS, getObstacleRect, loadProgress, markLevelCompleted } from './levels.js';
 import { createPlayer, updatePlayer, rectsOverlap } from './player.js';
 import { initInput, consumePress, isHeld, clearInput } from './input.js';
-import { initAudio, setMuted, isMuted, playHit, playGameOver, playWin, playMenuClick } from './audio.js';
+import { initAudio, setMuted, isMuted, playHit, playGameOver, playWin, playMenuClick, playJumpscare } from './audio.js';
 import { renderGame } from './renderer.js';
 
 const PROFILE_KEY = 'teleport_dash_player_name';
+const JUMPSCARE_KEY = 'teleport_dash_jumpscares';
 
 const screens = {
   profile: document.getElementById('screen-profile'),
@@ -37,6 +38,7 @@ const winStats = document.getElementById('win-stats');
 const levelList = document.getElementById('level-list');
 const levelProgress = document.getElementById('level-progress');
 const btnSoundSettings = document.getElementById('btn-sound-settings');
+const btnJumpscaresSettings = document.getElementById('btn-jumpscares-settings');
 const btnSoundGame = document.getElementById('btn-sound-game');
 
 let gameState = 'MENU';
@@ -47,6 +49,9 @@ let elapsed = 0;
 let score = 0;
 let lastTime = 0;
 let animationId = null;
+let scareEffect = null;
+let triggeredScares = new Set();
+let jumpscaresEnabled = localStorage.getItem(JUMPSCARE_KEY) !== 'false';
 
 function showScreen(name) {
   Object.values(screens).forEach((s) => s.classList.remove('active'));
@@ -109,6 +114,8 @@ function startLevel(level) {
   cameraX = Math.max(0, player.x - 180);
   elapsed = 0;
   score = 0;
+  scareEffect = null;
+  triggeredScares = new Set();
   gameState = 'PLAYING';
   lastTime = performance.now();
 
@@ -177,6 +184,37 @@ function loop(now) {
     hudTimer.textContent = `Time: ${elapsed.toFixed(1)}s`;
     updateTeleportHud(player.teleportCooldown);
 
+    // Jumpscare triggers (lethal if player doesn't teleport within 0.45s)
+    if (scareEffect) {
+      if (player.surface !== scareEffect.startSurface) {
+        scareEffect = null;
+      } else {
+        scareEffect.timer -= dt;
+        if (scareEffect.timer <= 0) {
+          scareEffect = null;
+          gameState = 'LOSE';
+          playHit();
+          playGameOver();
+          overlays.lose.classList.add('active');
+        }
+      }
+    }
+    if (jumpscaresEnabled && currentLevel.scares) {
+      currentLevel.scares.forEach((scare, idx) => {
+        if (!triggeredScares.has(idx) && player.x >= scare.x) {
+          triggeredScares.add(idx);
+          const randomVariant = Math.random() < 0.5 ? 'eye' : 'fangs';
+          scareEffect = {
+            variant: scare.moving ? randomVariant : scare.variant,
+            moving: Boolean(scare.moving),
+            startSurface: player.surface,
+            timer: 1.0,
+          };
+          playJumpscare();
+        }
+      });
+    }
+
     // Check obstacle collision
     const hit = currentLevel.obstacles.some((obs) => rectsOverlap(player, getObstacleRect(obs)));
     if (hit) {
@@ -196,7 +234,7 @@ function loop(now) {
   }
 
   if (currentLevel && player) {
-    renderGame(ctx, canvas, { player, level: currentLevel, cameraX });
+    renderGame(ctx, canvas, { player, level: currentLevel, cameraX, scareEffect });
   }
 
   animationId = requestAnimationFrame(loop);
@@ -224,6 +262,12 @@ loadProgress();
 const initialSoundLabel = `Sound: ${isMuted() ? 'OFF' : 'ON'}`;
 btnSoundSettings.textContent = initialSoundLabel;
 btnSoundGame.textContent = initialSoundLabel;
+btnJumpscaresSettings.textContent = `Jumpscares: ${jumpscaresEnabled ? 'ON' : 'OFF'}`;
+btnJumpscaresSettings.addEventListener('click', () => {
+  jumpscaresEnabled = !jumpscaresEnabled;
+  localStorage.setItem(JUMPSCARE_KEY, String(jumpscaresEnabled));
+  btnJumpscaresSettings.textContent = `Jumpscares: ${jumpscaresEnabled ? 'ON' : 'OFF'}`;
+});
 initProfile();
 
 document.querySelectorAll('.btn').forEach((btn) => {

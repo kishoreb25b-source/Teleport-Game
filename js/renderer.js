@@ -13,7 +13,14 @@ const PLANETS = [
 ];
 
 export function renderGame(ctx, canvas, state) {
-  const { player, level, cameraX } = state;
+  const { player, level, cameraX, scareEffect } = state;
+
+  ctx.save();
+  if (scareEffect) {
+    const shakeX = (Math.random() - 0.5) * 10;
+    const shakeY = (Math.random() - 0.5) * 10;
+    ctx.translate(shakeX, shakeY);
+  }
 
   // Dark blue/purple space background
   const bg = ctx.createLinearGradient(0, 0, 0, canvas.height);
@@ -52,20 +59,49 @@ export function renderGame(ctx, canvas, state) {
   ctx.fillStyle = '#38bdf8';
   ctx.fillRect(0, FLOOR_Y, canvas.width, 4);
 
-  // Obstacles (futuristic neon energy barriers)
+  // Obstacles (barrier, spike, drone)
   level.obstacles.forEach((obs) => {
     const r = getObstacleRect(obs);
     const sx = r.x - cameraX;
     if (sx + r.w < -20 || sx > canvas.width + 20) return;
 
-    ctx.fillStyle = '#450a0a';
-    ctx.fillRect(sx, r.y, r.w, r.h);
-    ctx.strokeStyle = '#ef4444';
-    ctx.lineWidth = 2.5;
-    ctx.strokeRect(sx, r.y, r.w, r.h);
+    if (obs.type === 'spike') {
+      ctx.fillStyle = '#a855f7';
+      ctx.strokeStyle = '#f3e8ff';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      if (obs.surface === 'floor') {
+        ctx.moveTo(sx, r.y + r.h);
+        ctx.lineTo(sx + r.w / 2, r.y);
+        ctx.lineTo(sx + r.w, r.y + r.h);
+      } else {
+        ctx.moveTo(sx, r.y);
+        ctx.lineTo(sx + r.w / 2, r.y + r.h);
+        ctx.lineTo(sx + r.w, r.y);
+      }
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+    } else if (obs.type === 'drone') {
+      ctx.fillStyle = '#3b0764';
+      ctx.strokeStyle = '#f43f5e';
+      ctx.lineWidth = 2.5;
+      ctx.fillRect(sx, r.y + 8, r.w, r.h - 16);
+      ctx.strokeRect(sx, r.y + 8, r.w, r.h - 16);
+      ctx.fillStyle = '#fb7185';
+      ctx.beginPath();
+      ctx.arc(sx + r.w / 2, r.y + r.h / 2, 7, 0, Math.PI * 2);
+      ctx.fill();
+    } else {
+      ctx.fillStyle = '#450a0a';
+      ctx.fillRect(sx, r.y, r.w, r.h);
+      ctx.strokeStyle = '#ef4444';
+      ctx.lineWidth = 2.5;
+      ctx.strokeRect(sx, r.y, r.w, r.h);
 
-    ctx.fillStyle = '#fca5a5';
-    ctx.fillRect(sx + r.w / 2 - 2, r.y + 6, 4, r.h - 12);
+      ctx.fillStyle = '#fca5a5';
+      ctx.fillRect(sx + r.w / 2 - 2, r.y + 6, 4, r.h - 12);
+    }
   });
 
   // Goal gate
@@ -154,6 +190,67 @@ export function renderGame(ctx, canvas, state) {
     ctx.fillRect(px - 40, player.y + 8, player.w, player.h - 16);
   }
   drawRunner(ctx, px, player);
+
+  // Brief Jumpscare Flash & Creature Overlay
+  if (scareEffect) {
+    const alpha = Math.max(0, scareEffect.timer / 1.0);
+    ctx.fillStyle = `rgba(239, 68, 68, ${alpha * 0.22})`;
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+    const cx = canvas.width / 2;
+    const cy = canvas.height / 2;
+    ctx.save();
+    ctx.globalAlpha = Math.min(1, alpha * 1.4);
+    ctx.fillStyle = '#090d16';
+    ctx.strokeStyle = '#f43f5e';
+    ctx.lineWidth = 4;
+    ctx.beginPath();
+    ctx.arc(cx, cy, 74, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+
+    ctx.fillStyle = '#f43f5e';
+    if (scareEffect.variant === 'eye') {
+      ctx.beginPath();
+      ctx.arc(cx, cy - 8, 22, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = '#090d16';
+      ctx.fillRect(cx - 4, cy - 24, 8, 32);
+    } else {
+      ctx.beginPath();
+      ctx.arc(cx - 24, cy - 16, 10, 0, Math.PI * 2);
+      ctx.arc(cx + 24, cy - 16, 10, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.strokeStyle = '#fda4af';
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.moveTo(cx - 28, cy + 20);
+      ctx.lineTo(cx - 14, cy + 34);
+      ctx.lineTo(cx, cy + 18);
+      ctx.lineTo(cx + 14, cy + 34);
+      ctx.lineTo(cx + 28, cy + 20);
+      ctx.stroke();
+    }
+    ctx.fillStyle = '#fef08a';
+    ctx.font = 'bold 18px Segoe UI, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText(`TELEPORT! (E) - ${scareEffect.timer.toFixed(1)}s`, cx, cy + 100);
+
+    // Moving block jumpscare in Levels 4-5
+    if (scareEffect.moving) {
+      const progress = 1 - alpha;
+      const blockX = canvas.width - progress * (canvas.width - 140);
+      const blockY = scareEffect.startSurface === 'floor' ? FLOOR_Y - 56 : CEILING_Y;
+      ctx.fillStyle = '#dc2626';
+      ctx.strokeStyle = '#fca5a5';
+      ctx.lineWidth = 3;
+      ctx.fillRect(blockX, blockY, 52, 56);
+      ctx.strokeRect(blockX, blockY, 52, 56);
+    }
+    ctx.restore();
+  }
+
+  ctx.restore();
 }
 
 function drawRunner(ctx, px, player) {

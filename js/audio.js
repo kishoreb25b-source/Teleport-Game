@@ -78,3 +78,8 @@ export function playWin() {
 export function playBlocked() {
   playTone(130, 0.08, 'square', 0.07, 95);
 }
+
+export function playJumpscare() {
+  playTone(110, 0.28, 'sawtooth', 0.16, 480);
+  playTone(117, 0.25, 'square', 0.12, 65);
+}
