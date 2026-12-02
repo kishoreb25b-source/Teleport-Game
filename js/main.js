@@ -158,6 +158,10 @@ function restartLevel() {
 function stopToLevels() {
   gameState = 'MENU';
   stopAmbience();
+  if (animationId) {
+    cancelAnimationFrame(animationId);
+    animationId = null;
+  }
   hideOverlays();
   openLevelSelect();
 }
@@ -198,6 +202,7 @@ function loop(now) {
         if (scareEffect.timer <= 0) {
           scareEffect = null;
           gameState = 'LOSE';
+          stopAmbience();
           playHit();
           playGameOver();
           const best = updateBestScore(currentLevel.id, score);
@@ -227,6 +232,7 @@ function loop(now) {
     const hit = currentLevel.obstacles.some((obs) => rectsOverlap(player, getObstacleRect(obs)));
     if (hit) {
       gameState = 'LOSE';
+      stopAmbience();
       playHit();
       playGameOver();
       const best = updateBestScore(currentLevel.id, score);
@@ -235,6 +241,7 @@ function loop(now) {
       overlays.lose.classList.add('active');
     } else if (player.x >= currentLevel.goalX) {
       gameState = 'WIN';
+      stopAmbience();
       playWin();
       markLevelCompleted(currentLevel.id, score);
       const best = getBestScore(currentLevel.id);

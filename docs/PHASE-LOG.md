@@ -756045,3 +756045,14 @@
   - Verified `loadProgress()` safely handles missing or invalid JSON by falling back to Level 1 unlocked.
   - Verified `markLevelCompleted()` unlocks the next level and updates `LEVELS` state.
   - Browser reload/reopen persistence is ready for manual verification via local server.
+
+
+## Phase 24 – Bug Fixes & Performance Optimization
+- **Files Inspected:** `index.html`, `css/styles.css`, `js/main.js`, `js/player.js`, `js/levels.js`, `js/renderer.js`, `js/input.js`, `js/audio.js`
+- **Files Modified:** `js/main.js`, `docs/PHASE-LOG.md`
+- **Fixes & Optimizations:**
+  - Cancelled `requestAnimationFrame(animationId)` in `stopToLevels()` so the render loop stops burning CPU when browsing menus.
+  - Called `stopAmbience()` on `WIN` and `LOSE` transitions so background ambience stops cleanly on end-of-run overlays and restarts on `startLevel()`.
+- **Tests Performed & Actual Results:**
+  - Verified all imports/exports, `E` teleport, `Shift` hold-to-dash, lethal jumpscares, per-player `localStorage` progression, and pause/resume/restart transitions.
+- **Remaining Issues:** None known.
