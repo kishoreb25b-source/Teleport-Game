@@ -1,99 +1,101 @@
-const Player = {
-    x: 80,
-    y: 350,
-    width: 34,
-    height: 34,
-    vx: 0,
-    vy: 0,
-    facing: 1,
-    onGround: false,
+import { FLOOR_Y, CEILING_Y, getObstacleRect } from './levels.js';
+import { playJump, playDash, playTeleport } from './audio.js';
 
+export function rectsOverlap(a, b) {
+  return (
+    a.x < b.x + b.w &&
+    a.x + a.w > b.x &&
+    a.y < b.y + b.h &&
+    a.y + a.h > b.y
+  );
+}
+
+export function createPlayer(speed) {
+  const h = 44;
+  return {
+    x: 100,
+    y: FLOOR_Y - h,
+    w: 34,
+    h,
+    vy: 0,
+    baseSpeed: speed,
+    surface: 'floor',
+    grounded: true,
     dashTimer: 0,
     dashCooldown: 0,
-    teleportWindow: 0,
+    teleportCooldown: 0,
+    teleportEffect: null,
+  };
+}
 
-    reset() {
-        this.x = 80;
-        this.y = 350;
-        this.vx = 0;
-        this.vy = 0;
-        this.facing = 1;
-        this.onGround = false;
-        this.dashTimer = 0;
-        this.dashCooldown = 0;
-        this.teleportWindow = 0;
-    },
+export function updatePlayer(player, dt, actions, obstacles) {
+  // Cooldowns
+  if (player.dashTimer > 0) player.dashTimer = Math.max(0, player.dashTimer - dt);
+  if (player.dashCooldown > 0) player.dashCooldown = Math.max(0, player.dashCooldown - dt);
+  if (player.teleportCooldown > 0) player.teleportCooldown = Math.max(0, player.teleportCooldown - dt);
+  if (player.teleportEffect) {
+    player.teleportEffect.timer -= dt;
+    if (player.teleportEffect.timer <= 0) player.teleportEffect = null;
+  }
 
-    update(dt, platforms) {
-        const moveSpeed = 280;
-        const jumpForce = -540;
-        const gravity = 1450;
+  // Dash (Shift)
+  if (actions.dash && player.dashCooldown <= 0) {
+    player.dashTimer = 0.18;
+    player.dashCooldown = 0.7;
+    playDash();
+  }
 
-        if (this.dashCooldown > 0) this.dashCooldown -= dt;
-        if (this.teleportWindow > 0) this.teleportWindow -= dt;
+  // Wall-to-wall Teleport (E)
+  if (actions.teleport && player.teleportCooldown <= 0) {
+    const nextSurface = player.surface === 'floor' ? 'ceiling' : 'floor';
+    const nextY = nextSurface === 'floor' ? FLOOR_Y - player.h : CEILING_Y;
+    const candidate = { x: player.x, y: nextY, w: player.w, h: player.h };
 
-        // Horizontal movement (unless currently dashing)
-        if (this.dashTimer > 0) {
-            this.dashTimer -= dt;
-            this.vx = this.facing * 720;
-        } else {
-            this.vx = 0;
-            if (Input.left) {
-                this.vx = -moveSpeed;
-                this.facing = -1;
-            }
-            if (Input.right) {
-                this.vx = moveSpeed;
-                this.facing = 1;
-            }
-        }
+    const inBounds = nextY >= CEILING_Y && nextY + player.h <= FLOOR_Y;
+    const blocked = obstacles.some((obs) => rectsOverlap(candidate, getObstacleRect(obs)));
 
-        // Jump
-        if (Input.jump && this.onGround) {
-            this.vy = jumpForce;
-            this.onGround = false;
-            AudioManager.play("jump");
-        }
-
-        // Dash (Shift)
-        if (Input.dash && this.dashCooldown <= 0 && this.dashTimer <= 0) {
-            this.dashTimer = 0.16;
-            this.dashCooldown = 0.6;
-            this.teleportWindow = 0.35; // E can be pressed right after dashing
-            AudioManager.play("dash");
-        }
-
-        // Teleport (E - only immediately after dashing)
-        if (Input.teleport && this.teleportWindow > 0) {
-            this.x += this.facing * 130;
-            this.teleportWindow = 0;
-            AudioManager.play("teleport");
-        }
-
-        // Apply gravity
-        this.vy += gravity * dt;
-
-        // Move X then Y, checking platform collisions
-        this.x += this.vx * dt;
-        if (this.x < 0) this.x = 0;
-
-        this.y += this.vy * dt;
-        this.onGround = false;
-
-        for (const p of platforms) {
-            if (
-                this.x < p.x + p.w &&
-                this.x + this.width > p.x &&
-                this.y < p.y + p.h &&
-                this.y + this.height > p.y
-            ) {
-                // Landing on top of a platform
-                if (this.vy > 0 && this.y + this.height - this.vy * dt <= p.y + 10) {
-                    this.y = p.y - this.height;
-                    this.vy = 0;
-                    this.onGround = true;
-                }
-            }
-        }
+    if (inBounds && !blocked) {
+      const fromY = player.y + player.h / 2;
+      player.surface = nextSurface;
+      player.y = nextY;
+      player.vy = 0;
+      player.grounded = true;
+      player.teleportCooldown = 0.28;
+      player.teleportEffect = {
+        x: player.x + player.w / 2,
+        fromY,
+        toY: player.y + player.h / 2,
+        timer: 0.22,
+      };
+      playTeleport();
     }
-};
+  }
+
+  // Jump (Space)
+  if (actions.jump && player.grounded) {
+    const jumpStrength = 560;
+    player.vy = player.surface === 'floor' ? -jumpStrength : jumpStrength;
+    player.grounded = false;
+    playJump();
+  }
+
+  // Automatic forward running
+  const speedMultiplier = player.dashTimer > 0 ? 1.85 : 1;
+  player.x += player.baseSpeed * speedMultiplier * dt;
+
+  // Gravity toward current surface
+  const gravity = 1650;
+  player.vy += (player.surface === 'floor' ? gravity : -gravity) * dt;
+  player.y += player.vy * dt;
+
+  // Surface attachment
+  if (player.surface === 'floor' && player.y >= FLOOR_Y - player.h) {
+    player.y = FLOOR_Y - player.h;
+    player.vy = 0;
+    player.grounded = true;
+  } else if (player.surface === 'ceiling' && player.y <= CEILING_Y) {
+    player.y = CEILING_Y;
+    player.vy = 0;
+    player.grounded = true;
+  }
+}

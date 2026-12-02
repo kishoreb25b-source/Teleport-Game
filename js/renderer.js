@@ -1,73 +1,79 @@
-const Renderer = {
-    canvas: null,
-    ctx: null,
-    stars: Array.from({ length: 70 }, () => ({
-        x: Math.random() * 960,
-        y: Math.random() * 540,
-        size: Math.random() * 2 + 1,
-        speed: Math.random() * 0.4 + 0.15
-    })),
+import { FLOOR_Y, CEILING_Y, getObstacleRect } from './levels.js';
 
-    draw(level, player, cameraX) {
-        if (!this.canvas) {
-            this.canvas = document.getElementById("game-canvas");
-            this.ctx = this.canvas.getContext("2d");
-        }
+export function renderGame(ctx, canvas, state) {
+  const { player, level, cameraX } = state;
 
-        const ctx = this.ctx;
-        ctx.clearRect(0, 0, 960, 540);
+  // Background
+  ctx.fillStyle = '#070b14';
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
 
-        // Deep space gradient background
-        const bg = ctx.createLinearGradient(0, 0, 0, 540);
-        bg.addColorStop(0, "#0b0f2a");
-        bg.addColorStop(1, "#161b40");
-        ctx.fillStyle = bg;
-        ctx.fillRect(0, 0, 960, 540);
+  // Subtle scrolling grid lines
+  ctx.strokeStyle = '#0f172a';
+  ctx.lineWidth = 1;
+  const gridOffset = -(cameraX % 80);
+  for (let gx = gridOffset; gx < canvas.width; gx += 80) {
+    ctx.beginPath();
+    ctx.moveTo(gx, CEILING_Y);
+    ctx.lineTo(gx, FLOOR_Y);
+    ctx.stroke();
+  }
 
-        // Moving parallax stars
-        ctx.fillStyle = "#ffffff";
-        for (const st of this.stars) {
-            const sx = ((st.x - cameraX * st.speed) % 960 + 960) % 960;
-            ctx.fillRect(sx, st.y, st.size, st.size);
-        }
+  // Ceiling & Floor
+  ctx.fillStyle = '#1e293b';
+  ctx.fillRect(0, 0, canvas.width, CEILING_Y);
+  ctx.fillRect(0, FLOOR_Y, canvas.width, canvas.height - FLOOR_Y);
 
-        ctx.save();
-        ctx.translate(-cameraX, 0);
+  ctx.fillStyle = '#334155';
+  ctx.fillRect(0, CEILING_Y - 4, canvas.width, 4);
+  ctx.fillRect(0, FLOOR_Y, canvas.width, 4);
 
-        // Platforms
-        ctx.fillStyle = "#1b1b42";
-        ctx.strokeStyle = "#00f0ff";
-        ctx.lineWidth = 2;
-        for (const p of level.platforms) {
-            ctx.fillRect(p.x, p.y, p.w, p.h);
-            ctx.strokeRect(p.x, p.y, p.w, p.h);
-        }
+  // Obstacles
+  level.obstacles.forEach((obs) => {
+    const r = getObstacleRect(obs);
+    const sx = r.x - cameraX;
+    if (sx + r.w < -20 || sx > canvas.width + 20) return;
 
-        // Spikes
-        ctx.fillStyle = "#ff2a6d";
-        for (const s of level.spikes) {
-            ctx.beginPath();
-            ctx.moveTo(s.x, s.y + s.h);
-            ctx.lineTo(s.x + s.w / 2, s.y);
-            ctx.lineTo(s.x + s.w, s.y + s.h);
-            ctx.closePath();
-            ctx.fill();
-        }
+    ctx.fillStyle = '#ef4444';
+    ctx.fillRect(sx, r.y, r.w, r.h);
+    ctx.strokeStyle = '#fca5a5';
+    ctx.lineWidth = 2;
+    ctx.strokeRect(sx, r.y, r.w, r.h);
+  });
 
-        // Goal Portal
-        ctx.fillStyle = "#05ffa1";
-        ctx.shadowColor = "#05ffa1";
-        ctx.shadowBlur = 15;
-        ctx.fillRect(level.goalX, 240, 24, 160);
-        ctx.shadowBlur = 0;
+  // Goal gate
+  const goalScreenX = level.goalX - cameraX;
+  ctx.fillStyle = 'rgba(250, 204, 21, 0.22)';
+  ctx.fillRect(goalScreenX, CEILING_Y, 44, FLOOR_Y - CEILING_Y);
+  ctx.strokeStyle = '#facc15';
+  ctx.lineWidth = 2;
+  ctx.strokeRect(goalScreenX, CEILING_Y, 44, FLOOR_Y - CEILING_Y);
 
-        // Glowing Player Cube
-        ctx.fillStyle = player.teleportWindow > 0 ? "#ffe600" : "#00f0ff";
-        ctx.shadowColor = ctx.fillStyle;
-        ctx.shadowBlur = 14;
-        ctx.fillRect(player.x, player.y, player.width, player.height);
-        ctx.shadowBlur = 0;
+  // Teleport visual effect
+  if (player.teleportEffect) {
+    const fx = player.teleportEffect;
+    const sx = fx.x - cameraX;
+    const alpha = Math.max(0, fx.timer / 0.22);
+    ctx.strokeStyle = `rgba(94, 234, 212, ${alpha})`;
+    ctx.lineWidth = 4;
+    ctx.beginPath();
+    ctx.moveTo(sx, fx.fromY);
+    ctx.lineTo(sx, fx.toY);
+    ctx.stroke();
 
-        ctx.restore();
-    }
-};
+    ctx.beginPath();
+    ctx.arc(sx, fx.toY, 24 * (1 - alpha) + 8, 0, Math.PI * 2);
+    ctx.stroke();
+  }
+
+  // Ninja player
+  const px = player.x - cameraX;
+  ctx.fillStyle = player.dashTimer > 0 ? '#38bdf8' : '#5eead4';
+  ctx.fillRect(px, player.y, player.w, player.h);
+
+  // Ninja headband & eye indicator
+  const eyeY = player.surface === 'floor' ? player.y + 10 : player.y + player.h - 16;
+  ctx.fillStyle = '#0f172a';
+  ctx.fillRect(px + 4, eyeY, player.w - 8, 6);
+  ctx.fillStyle = '#f8fafc';
+  ctx.fillRect(px + player.w - 11, eyeY + 1, 5, 4);
+}

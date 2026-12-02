@@ -1,39 +1,65 @@
-const AudioManager = {
-    soundOn: true,
-    music: null,
-    sfx: {},
+let ctx = null;
+let muted = false;
 
-    init() {
-        this.music = new Audio("assets/audio/music.wav");
-        this.music.loop = true;
-        this.music.volume = 0.4;
+function getContext() {
+  if (!ctx) {
+    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+    if (AudioCtx) ctx = new AudioCtx();
+  }
+  if (ctx && ctx.state === 'suspended') {
+    ctx.resume();
+  }
+  return ctx;
+}
 
-        const names = ["jump", "dash", "teleport", "crash", "win", "lose"];
-        names.forEach((name) => {
-            this.sfx[name] = new Audio(`assets/audio/${name}.wav`);
-            this.sfx[name].volume = 0.6;
-        });
-    },
+function playTone(freq, duration, type = 'sine', volume = 0.14, slideTo = null) {
+  if (muted) return;
+  const audio = getContext();
+  if (!audio) return;
 
-    toggle() {
-        this.soundOn = !this.soundOn;
-        if (!this.soundOn && this.music) {
-            this.music.pause();
-        } else if (this.soundOn && this.music) {
-            this.music.play().catch(() => { });
-        }
-        return this.soundOn;
-    },
+  const now = audio.currentTime;
+  const osc = audio.createOscillator();
+  const gain = audio.createGain();
 
-    startMusic() {
-        if (this.soundOn && this.music) {
-            this.music.play().catch(() => { });
-        }
-    },
+  osc.type = type;
+  osc.frequency.setValueAtTime(freq, now);
+  if (slideTo) {
+    osc.frequency.exponentialRampToValueAtTime(slideTo, now + duration);
+  }
 
-    play(name) {
-        if (!this.soundOn || !this.sfx[name]) return;
-        this.sfx[name].currentTime = 0;
-        this.sfx[name].play().catch(() => { });
-    }
-};
+  gain.gain.setValueAtTime(volume, now);
+  gain.gain.exponentialRampToValueAtTime(0.001, now + duration);
+
+  osc.connect(gain);
+  gain.connect(audio.destination);
+  osc.start(now);
+  osc.stop(now + duration);
+}
+
+export function setMuted(value) {
+  muted = value;
+}
+
+export function isMuted() {
+  return muted;
+}
+
+export function playJump() {
+  playTone(320, 0.12, 'square', 0.1, 560);
+}
+
+export function playDash() {
+  playTone(220, 0.14, 'sawtooth', 0.1, 440);
+}
+
+export function playTeleport() {
+  playTone(680, 0.16, 'triangle', 0.15, 240);
+}
+
+export function playHit() {
+  playTone(140, 0.24, 'sawtooth', 0.16, 55);
+}
+
+export function playWin() {
+  playTone(523, 0.12, 'triangle', 0.14, 784);
+}

@@ -1,80 +1,196 @@
-const App = {
-    playerName: "",
-    unlockedLevel: 1,
+import { LEVELS, getLevelsByDifficulty, getObstacleRect } from './levels.js';
+import { createPlayer, updatePlayer, rectsOverlap } from './player.js';
+import { initInput, consumePress, clearInput } from './input.js';
+import { setMuted, isMuted, playHit, playWin } from './audio.js';
+import { renderGame } from './renderer.js';
 
-    showScreen(id) {
-        document.querySelectorAll(".screen").forEach((s) => s.classList.remove("active"));
-        document.getElementById(id).classList.add("active");
-    },
-
-    init() {
-        Input.init();
-        AudioManager.init();
-
-        const nameForm = document.getElementById("name-form");
-        const nameInput = document.getElementById("player-name-input");
-        const displayName = document.getElementById("display-player-name");
-        const soundBtn = document.getElementById("btn-sound-toggle");
-
-        if (this.playerName) {
-            nameInput.value = this.playerName;
-        }
-
-        nameForm.addEventListener("submit", (e) => {
-            e.preventDefault();
-            this.playerName = nameInput.value.trim() || "Player";
-            localStorage.setItem("td_name", this.playerName);
-            displayName.textContent = this.playerName;
-            AudioManager.startMusic();
-            this.showScreen("screen-dashboard");
-        });
-
-        document.getElementById("btn-start-game").addEventListener("click", () => {
-            this.renderLevels();
-            this.showScreen("screen-levels");
-        });
-
-        soundBtn.addEventListener("click", () => {
-            const on = AudioManager.toggle();
-            soundBtn.textContent = on ? "SOUND: ON" : "SOUND: OFF";
-        });
-
-        document.getElementById("btn-back-dashboard").addEventListener("click", () => {
-            this.showScreen("screen-dashboard");
-        });
-    },
-
-    renderLevels() {
-        const grid = document.getElementById("level-grid");
-        grid.innerHTML = "";
-
-        const difficulties = ["Easy", "Easy-Medium", "Medium", "Medium-Hard", "Hard"];
-
-        for (let i = 1; i <= 5; i++) {
-            const btn = document.createElement("button");
-            const locked = i > this.unlockedLevel;
-            btn.className = "level-btn" + (locked ? " locked" : "");
-            btn.disabled = locked;
-            btn.innerHTML = `Level ${i}<br><small>${difficulties[i - 1]}</small>`;
-
-            if (!locked) {
-                btn.addEventListener("click", () => {
-                    this.showScreen("screen-game");
-                    if (typeof Game !== "undefined") {
-                        Game.startLevel(i);
-                    }
-                });
-            }
-            grid.appendChild(btn);
-        }
-    },
-
-    unlockNextLevel(currentLevel) {
-        if (currentLevel >= this.unlockedLevel && currentLevel < 5) {
-            this.unlockedLevel = currentLevel + 1;
-            localStorage.setItem("td_unlocked", this.unlockedLevel);
-        }
-    }
+const screens = {
+  menu: document.getElementById('screen-menu'),
+  difficulty: document.getElementById('screen-difficulty'),
+  levels: document.getElementById('screen-levels'),
+  game: document.getElementById('screen-game'),
 };
 
-window.addEventListener("DOMContentLoaded", () => App.init());
+const overlays = {
+  pause: document.getElementById('overlay-pause'),
+  win: document.getElementById('overlay-win'),
+  lose: document.getElementById('overlay-lose'),
+};
+
+const canvas = document.getElementById('game-canvas');
+const ctx = canvas.getContext('2d');
+
+const hudLevelName = document.getElementById('hud-level-name');
+const hudScore = document.getElementById('hud-score');
+const hudTimer = document.getElementById('hud-timer');
+const winStats = document.getElementById('win-stats');
+const levelList = document.getElementById('level-list');
+const levelSelectHeading = document.getElementById('level-select-heading');
+const btnSoundMenu = document.getElementById('btn-sound-menu');
+const btnSoundGame = document.getElementById('btn-sound-game');
+
+let gameState = 'MENU';
+let currentLevel = null;
+let player = null;
+let cameraX = 0;
+let elapsed = 0;
+let score = 0;
+let lastTime = 0;
+let animationId = null;
+
+function showScreen(name) {
+  Object.values(screens).forEach((s) => s.classList.remove('active'));
+  screens[name].classList.add('active');
+}
+
+function hideOverlays() {
+  Object.values(overlays).forEach((o) => o.classList.remove('active'));
+}
+
+function toggleSound() {
+  setMuted(!isMuted());
+  const label = `Sound: ${isMuted() ? 'OFF' : 'ON'}`;
+  btnSoundMenu.textContent = label;
+  btnSoundGame.textContent = label;
+}
+
+function openLevelSelect(difficulty) {
+  const title = difficulty.charAt(0).toUpperCase() + difficulty.slice(1);
+  levelSelectHeading.textContent = `${title} Levels`;
+  levelList.innerHTML = '';
+
+  getLevelsByDifficulty(difficulty).forEach((level) => {
+    const btn = document.createElement('button');
+    btn.className = 'btn btn-primary';
+    btn.textContent = level.unlocked ? level.name : `${level.name} (Locked)`;
+    btn.disabled = !level.unlocked;
+    if (level.unlocked) {
+      btn.addEventListener('click', () => startLevel(level));
+    }
+    levelList.appendChild(btn);
+  });
+
+  showScreen('levels');
+}
+
+function startLevel(level) {
+  currentLevel = level;
+  player = createPlayer(level.speed);
+  cameraX = Math.max(0, player.x - 180);
+  elapsed = 0;
+  score = 0;
+  gameState = 'PLAYING';
+  lastTime = performance.now();
+
+  hudLevelName.textContent = level.name;
+  hudScore.textContent = 'Score: 0';
+  hudTimer.textContent = 'Time: 0.0s';
+  hideOverlays();
+  clearInput();
+  showScreen('game');
+
+  if (!animationId) {
+    animationId = requestAnimationFrame(loop);
+  }
+}
+
+function pauseGame() {
+  if (gameState !== 'PLAYING') return;
+  gameState = 'PAUSED';
+  overlays.pause.classList.add('active');
+}
+
+function resumeGame() {
+  if (gameState !== 'PAUSED') return;
+  gameState = 'PLAYING';
+  lastTime = performance.now();
+  clearInput();
+  hideOverlays();
+}
+
+function restartLevel() {
+  if (currentLevel) startLevel(currentLevel);
+}
+
+function stopToLevels() {
+  gameState = 'MENU';
+  hideOverlays();
+  openLevelSelect(currentLevel ? currentLevel.difficulty : 'easy');
+}
+
+function loop(now) {
+  const dt = Math.min((now - lastTime) / 1000, 0.05);
+  lastTime = now;
+
+  if (consumePress(['Escape', 'KeyP'])) {
+    if (gameState === 'PLAYING') pauseGame();
+    else if (gameState === 'PAUSED') resumeGame();
+  }
+  if (consumePress(['KeyR']) && (gameState === 'PLAYING' || gameState === 'PAUSED')) {
+    restartLevel();
+  }
+
+  if (gameState === 'PLAYING' && currentLevel && player) {
+    const actions = {
+      jump: consumePress(['Space']),
+      dash: consumePress(['ShiftLeft', 'ShiftRight']),
+      teleport: consumePress(['KeyE']),
+    };
+
+    updatePlayer(player, dt, actions, currentLevel.obstacles);
+    cameraX = Math.max(0, player.x - 180);
+    elapsed += dt;
+    score = Math.floor(player.x / 10);
+
+    hudScore.textContent = `Score: ${score}`;
+    hudTimer.textContent = `Time: ${elapsed.toFixed(1)}s`;
+
+    // Check obstacle collision
+    const hit = currentLevel.obstacles.some((obs) => rectsOverlap(player, getObstacleRect(obs)));
+    if (hit) {
+      gameState = 'LOSE';
+      playHit();
+      overlays.lose.classList.add('active');
+    } else if (player.x >= currentLevel.goalX) {
+      gameState = 'WIN';
+      playWin();
+      const next = LEVELS.find((l) => l.id === currentLevel.id + 1);
+      if (next) next.unlocked = true;
+      winStats.textContent = `Score: ${score} | Time: ${elapsed.toFixed(1)}s`;
+      document.getElementById('btn-next-level').style.display = next ? 'block' : 'none';
+      overlays.win.classList.add('active');
+    }
+  }
+
+  if (currentLevel && player) {
+    renderGame(ctx, canvas, { player, level: currentLevel, cameraX });
+  }
+
+  animationId = requestAnimationFrame(loop);
+}
+
+// Wire UI
+initInput();
+document.getElementById('btn-play').addEventListener('click', () => showScreen('difficulty'));
+btnSoundMenu.addEventListener('click', toggleSound);
+btnSoundGame.addEventListener('click', toggleSound);
+document.getElementById('btn-back-to-menu').addEventListener('click', () => showScreen('menu'));
+document.getElementById('btn-back-to-difficulty').addEventListener('click', () => showScreen('difficulty'));
+document.getElementById('btn-back-to-levels').addEventListener('click', stopToLevels);
+document.getElementById('btn-pause').addEventListener('click', pauseGame);
+document.getElementById('btn-restart').addEventListener('click', restartLevel);
+document.getElementById('btn-resume').addEventListener('click', resumeGame);
+document.getElementById('btn-pause-restart').addEventListener('click', restartLevel);
+document.getElementById('btn-pause-levels').addEventListener('click', stopToLevels);
+document.getElementById('btn-win-restart').addEventListener('click', restartLevel);
+document.getElementById('btn-win-levels').addEventListener('click', stopToLevels);
+document.getElementById('btn-lose-restart').addEventListener('click', restartLevel);
+document.getElementById('btn-lose-levels').addEventListener('click', stopToLevels);
+document.getElementById('btn-next-level').addEventListener('click', () => {
+  const next = LEVELS.find((l) => l.id === currentLevel.id + 1);
+  if (next) startLevel(next);
+});
+
+document.querySelectorAll('.difficulty-btn').forEach((btn) => {
+  btn.addEventListener('click', () => openLevelSelect(btn.dataset.difficulty));
+});
