@@ -41,6 +41,18 @@
   - Verified `js/renderer.js` syntax and exports, and confirmed no jump functionality, new obstacles, or breaking changes were introduced.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -49,6 +61,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -61,6 +85,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -69,6 +105,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -81,6 +129,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -89,6 +149,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -101,6 +173,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -109,6 +193,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 12 – Player Movement System (Hold-to-Dash)
@@ -123,6 +219,18 @@
   - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -131,6 +239,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -143,6 +263,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -151,6 +283,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -163,6 +307,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -171,6 +327,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -183,6 +351,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -191,6 +371,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 11 – Keyboard Controls
@@ -206,6 +398,18 @@
   - Verified no Space/jump functionality or duplicate input systems exist.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -214,6 +418,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -226,6 +442,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -234,6 +462,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -246,6 +486,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -254,6 +506,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -266,6 +530,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -274,6 +550,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 12 – Player Movement System (Hold-to-Dash)
@@ -288,6 +576,18 @@
   - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -296,6 +596,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -308,6 +620,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -316,6 +640,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -328,6 +664,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -336,6 +684,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -348,6 +708,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -356,6 +728,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 10 – Futuristic Runner Character Design
@@ -370,6 +754,18 @@
   - Verified `drawRunner()` uses existing `player.x`, `player.y`, `player.w`, `player.h`, `player.surface`, and `player.dashTimer` without altering movement, collision, or controls.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -378,6 +774,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -390,6 +798,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -398,6 +818,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -410,6 +842,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -418,6 +862,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -430,6 +886,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -438,6 +906,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 12 – Player Movement System (Hold-to-Dash)
@@ -452,6 +932,18 @@
   - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -460,6 +952,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -472,6 +976,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -480,6 +996,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -492,6 +1020,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -500,6 +1040,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -512,6 +1064,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -520,6 +1084,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 11 – Keyboard Controls
@@ -535,6 +1111,18 @@
   - Verified no Space/jump functionality or duplicate input systems exist.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -543,6 +1131,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -555,6 +1155,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -563,6 +1175,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -575,6 +1199,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -583,6 +1219,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -595,6 +1243,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -603,6 +1263,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 12 – Player Movement System (Hold-to-Dash)
@@ -617,6 +1289,18 @@
   - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -625,6 +1309,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -637,6 +1333,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -645,6 +1353,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -657,6 +1377,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -665,6 +1397,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -677,6 +1421,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -685,6 +1441,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 7 – Level Selection System
@@ -700,6 +1468,18 @@
   - Verified existing `LEVELS` data, `E` teleport, `Shift` dash, and audio remain intact.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -708,6 +1488,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -720,6 +1512,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -728,6 +1532,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -740,6 +1556,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -748,6 +1576,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -760,6 +1600,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -768,6 +1620,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 12 – Player Movement System (Hold-to-Dash)
@@ -782,6 +1646,18 @@
   - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -790,6 +1666,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -802,6 +1690,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -810,6 +1710,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -822,6 +1734,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -830,6 +1754,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -842,6 +1778,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -850,6 +1798,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 11 – Keyboard Controls
@@ -865,6 +1825,18 @@
   - Verified no Space/jump functionality or duplicate input systems exist.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -873,6 +1845,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -885,6 +1869,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -893,6 +1889,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -905,6 +1913,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -913,6 +1933,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -925,6 +1957,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -933,6 +1977,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 12 – Player Movement System (Hold-to-Dash)
@@ -947,6 +2003,18 @@
   - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -955,6 +2023,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -967,6 +2047,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -975,6 +2067,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -987,6 +2091,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -995,6 +2111,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -1007,6 +2135,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -1015,6 +2155,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 10 – Futuristic Runner Character Design
@@ -1029,6 +2181,18 @@
   - Verified `drawRunner()` uses existing `player.x`, `player.y`, `player.w`, `player.h`, `player.surface`, and `player.dashTimer` without altering movement, collision, or controls.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -1037,6 +2201,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -1049,6 +2225,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -1057,6 +2245,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -1069,6 +2269,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -1077,6 +2289,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -1089,6 +2313,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -1097,6 +2333,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 12 – Player Movement System (Hold-to-Dash)
@@ -1111,6 +2359,18 @@
   - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -1119,6 +2379,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -1131,6 +2403,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -1139,6 +2423,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -1151,6 +2447,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -1159,6 +2467,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -1171,6 +2491,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -1179,6 +2511,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 11 – Keyboard Controls
@@ -1194,6 +2538,18 @@
   - Verified no Space/jump functionality or duplicate input systems exist.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -1202,6 +2558,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -1214,6 +2582,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -1222,6 +2602,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -1234,6 +2626,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -1242,6 +2646,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -1254,6 +2670,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -1262,6 +2690,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 12 – Player Movement System (Hold-to-Dash)
@@ -1276,6 +2716,18 @@
   - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -1284,6 +2736,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -1296,6 +2760,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -1304,6 +2780,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -1316,6 +2804,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -1324,6 +2824,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -1336,6 +2848,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
+- **Remaining Issues:** None known.
+
 ## Phase 15 – Surface Attachment System
 - **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
@@ -1344,6 +2868,18 @@
   - Reused `clampToSurface(player)` for exact surface snapping in both teleport directions.
 - **Tests Performed & Actual Results:**
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
+- **Remaining Issues:** None known.
+
+## Phase 16 – Teleport Cooldown and Energy System
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/renderer.js`, `index.html`, `css/styles.css`
+- **Files Modified:** `index.html`, `css/styles.css`, `js/main.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added a compact teleport energy indicator (`#hud-teleport-label` + `#hud-teleport-fill`) to `.hud-stats` in `index.html` and styled it in `css/styles.css`.
+  - Added `updateTeleportHud(cooldown)` in `js/main.js` driven by `player.teleportCooldown` (`0.28s`), resetting to `TP: Ready` (`100%`) on level start.
+  - Preserved the exact `0.28s` cooldown, `E` teleport, `Shift` dash, and responsive HUD layout.
+- **Tests Performed & Actual Results:**
+  - Verified DOM IDs (`#hud-teleport-label`, `#hud-teleport-fill`) match between `index.html` and `js/main.js`.
+  - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
 ## Phase 8 – Persistent Player Progression

@@ -31,6 +31,8 @@ const inputPlayerName = document.getElementById('input-player-name');
 const formProfile = document.getElementById('form-profile');
 const hudScore = document.getElementById('hud-score');
 const hudTimer = document.getElementById('hud-timer');
+const hudTeleportLabel = document.getElementById('hud-teleport-label');
+const hudTeleportFill = document.getElementById('hud-teleport-fill');
 const winStats = document.getElementById('win-stats');
 const levelList = document.getElementById('level-list');
 const levelProgress = document.getElementById('level-progress');
@@ -93,6 +95,14 @@ function openLevelSelect() {
   showScreen('levels');
 }
 
+function updateTeleportHud(cooldown) {
+  const ratio = Math.max(0, Math.min(1, 1 - cooldown / 0.28));
+  hudTeleportFill.style.width = `${Math.round(ratio * 100)}%`;
+  const ready = cooldown <= 0;
+  hudTeleportFill.classList.toggle('recharging', !ready);
+  hudTeleportLabel.textContent = ready ? 'TP: Ready' : 'TP: ...';
+}
+
 function startLevel(level) {
   currentLevel = level;
   player = createPlayer(level.speed);
@@ -105,6 +115,7 @@ function startLevel(level) {
   hudLevelName.textContent = level.name;
   hudScore.textContent = 'Score: 0';
   hudTimer.textContent = 'Time: 0.0s';
+  updateTeleportHud(0);
   hideOverlays();
   clearInput();
   showScreen('game');
@@ -164,6 +175,7 @@ function loop(now) {
 
     hudScore.textContent = `Score: ${score}`;
     hudTimer.textContent = `Time: ${elapsed.toFixed(1)}s`;
+    updateTeleportHud(player.teleportCooldown);
 
     // Check obstacle collision
     const hit = currentLevel.obstacles.some((obs) => rectsOverlap(player, getObstacleRect(obs)));

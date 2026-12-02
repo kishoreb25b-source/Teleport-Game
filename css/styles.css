@@ -125,10 +125,39 @@ h2 {
 
 .hud-stats {
   display: flex;
+  flex-wrap: wrap;
+  align-items: center;
   gap: 16px;
   font-size: 0.95rem;
   color: #5eead4;
   font-weight: 600;
+}
+
+.teleport-hud {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+}
+
+.teleport-bar {
+  width: 72px;
+  height: 8px;
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.teleport-fill {
+  width: 100%;
+  height: 100%;
+  background: #5eead4;
+  transition: background-color 0.1s ease;
+}
+
+.teleport-fill.recharging {
+  background: #6366f1;
 }
 
 .hud-actions {
