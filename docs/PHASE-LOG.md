@@ -42,3 +42,15 @@
   - Verified all DOM IDs (`#screen-levels`, `#level-list`, `#btn-back-to-menu-from-levels`) match between `index.html` and `js/main.js`.
   - Verified existing `LEVELS` data, `E` teleport, `Shift` dash, and audio remain intact.
 - **Remaining Issues:** None known.
+
+## Phase 8 – Persistent Player Progression
+- **Files Inspected:** `js/levels.js`, `js/main.js`, `index.html`
+- **Files Modified:** `js/levels.js`, `js/main.js`, `index.html`, `docs/PHASE-LOG.md`
+- **Implementation Summary:**
+  - Added `loadProgress()` and `markLevelCompleted(levelId, score)` in `js/levels.js` using `localStorage` (`teleport_dash_progress`) with `try/catch` fallback for missing/corrupted data.
+  - Persists `unlockedIds`, `completedIds`, and `bestScores` (preparing `bestScores` for Phase 22).
+  - Updated `#screen-levels` in `index.html` and `openLevelSelect()` in `js/main.js` to display `Progress: X / 5 Levels Completed` and `✅ Completed` on finished levels.
+- **Tests Performed & Actual Results:**
+  - Verified `loadProgress()` safely handles missing or invalid JSON by falling back to Level 1 unlocked.
+  - Verified `markLevelCompleted()` unlocks the next level and updates `LEVELS` state.
+  - Browser reload/reopen persistence is ready for manual verification via local server.

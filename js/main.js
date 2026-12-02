@@ -1,4 +1,4 @@
-import { LEVELS, getObstacleRect } from './levels.js';
+import { LEVELS, getObstacleRect, loadProgress, markLevelCompleted } from './levels.js';
 import { createPlayer, updatePlayer, rectsOverlap } from './player.js';
 import { initInput, consumePress, clearInput } from './input.js';
 import { initAudio, setMuted, isMuted, playHit, playGameOver, playWin, playMenuClick } from './audio.js';
@@ -33,6 +33,7 @@ const hudScore = document.getElementById('hud-score');
 const hudTimer = document.getElementById('hud-timer');
 const winStats = document.getElementById('win-stats');
 const levelList = document.getElementById('level-list');
+const levelProgress = document.getElementById('level-progress');
 const btnSoundSettings = document.getElementById('btn-sound-settings');
 const btnSoundGame = document.getElementById('btn-sound-game');
 
@@ -62,6 +63,9 @@ function toggleSound() {
 }
 
 function openLevelSelect() {
+  loadProgress();
+  const completedCount = LEVELS.filter((l) => l.completed).length;
+  levelProgress.textContent = `Progress: ${completedCount} / ${LEVELS.length} Levels Completed`;
   levelList.innerHTML = '';
 
   LEVELS.forEach((level) => {
@@ -69,7 +73,11 @@ function openLevelSelect() {
     card.className = 'level-card';
     card.disabled = !level.unlocked;
 
-    const status = level.unlocked ? 'Unlocked' : '🔒 Locked';
+    const status = level.completed
+      ? '✅ Completed'
+      : level.unlocked
+        ? 'Unlocked'
+        : '🔒 Locked';
     card.innerHTML = `
       <span class="level-card-num">Level ${level.id}</span>
       <span class="level-card-name">${level.name}</span>
@@ -166,8 +174,8 @@ function loop(now) {
     } else if (player.x >= currentLevel.goalX) {
       gameState = 'WIN';
       playWin();
+      markLevelCompleted(currentLevel.id, score);
       const next = LEVELS.find((l) => l.id === currentLevel.id + 1);
-      if (next) next.unlocked = true;
       winStats.textContent = `Score: ${score} | Time: ${elapsed.toFixed(1)}s`;
       document.getElementById('btn-next-level').style.display = next ? 'block' : 'none';
       overlays.win.classList.add('active');
@@ -199,6 +207,7 @@ function initProfile() {
 // Wire UI
 initInput();
 initAudio();
+loadProgress();
 const initialSoundLabel = `Sound: ${isMuted() ? 'OFF' : 'ON'}`;
 btnSoundSettings.textContent = initialSoundLabel;
 btnSoundGame.textContent = initialSoundLabel;

@@ -1,3 +1,5 @@
+const PROGRESS_KEY = 'teleport_dash_progress';
+
 export const FLOOR_Y = 470;
 export const CEILING_Y = 70;
 
@@ -101,4 +103,52 @@ export function getLevelsByDifficulty(difficulty) {
 export function getObstacleRect(obs) {
   const y = obs.surface === 'floor' ? FLOOR_Y - obs.h : CEILING_Y;
   return { x: obs.x, y, w: obs.w, h: obs.h };
+}
+
+export function loadProgress() {
+  let data = { unlockedIds: [1], completedIds: [], bestScores: {} };
+  try {
+    const raw = localStorage.getItem(PROGRESS_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (parsed && Array.isArray(parsed.unlockedIds) && Array.isArray(parsed.completedIds)) {
+        data = {
+          unlockedIds: parsed.unlockedIds.includes(1) ? parsed.unlockedIds : [1, ...parsed.unlockedIds],
+          completedIds: parsed.completedIds,
+          bestScores: parsed.bestScores && typeof parsed.bestScores === 'object' ? parsed.bestScores : {},
+        };
+      }
+    }
+  } catch {
+    // Fallback to default progress on invalid JSON
+  }
+
+  LEVELS.forEach((level) => {
+    level.unlocked = data.unlockedIds.includes(level.id);
+    level.completed = data.completedIds.includes(level.id);
+  });
+
+  return data;
+}
+
+export function markLevelCompleted(levelId, score = 0) {
+  const data = loadProgress();
+  if (!data.completedIds.includes(levelId)) {
+    data.completedIds.push(levelId);
+  }
+  const nextId = levelId + 1;
+  if (LEVELS.some((l) => l.id === nextId) && !data.unlockedIds.includes(nextId)) {
+    data.unlockedIds.push(nextId);
+  }
+  if (!data.bestScores[levelId] || score > data.bestScores[levelId]) {
+    data.bestScores[levelId] = score;
+  }
+
+  try {
+    localStorage.setItem(PROGRESS_KEY, JSON.stringify(data));
+  } catch {
+    // Ignore storage quota errors
+  }
+  loadProgress();
+  return data;
 }
