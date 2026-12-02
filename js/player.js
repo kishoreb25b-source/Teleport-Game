@@ -83,10 +83,12 @@ export function updatePlayer(player, dt, actions, obstacles) {
   }
   player.x += player.currentSpeed * dt;
 
-  // Gravity toward current surface
-  const gravity = 1650;
-  player.vy += (player.surface === 'floor' ? gravity : -gravity) * dt;
-  player.y += player.vy * dt;
+  // Keep attached to surface (zero vertical drift when grounded)
+  if (!player.grounded) {
+    const gravity = 1650;
+    player.vy += (player.surface === 'floor' ? gravity : -gravity) * dt;
+    player.y += player.vy * dt;
+  }
 
   // Surface boundary clamping & contact detection
   clampToSurface(player);
