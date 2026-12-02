@@ -1,6 +1,6 @@
 import { LEVELS, getObstacleRect, loadProgress, markLevelCompleted } from './levels.js';
 import { createPlayer, updatePlayer, rectsOverlap } from './player.js';
-import { initInput, consumePress, clearInput } from './input.js';
+import { initInput, consumePress, isHeld, clearInput } from './input.js';
 import { initAudio, setMuted, isMuted, playHit, playGameOver, playWin, playMenuClick } from './audio.js';
 import { renderGame } from './renderer.js';
 
@@ -153,7 +153,7 @@ function loop(now) {
 
   if (gameState === 'PLAYING' && currentLevel && player) {
     const actions = {
-      dash: consumePress(['ShiftLeft', 'ShiftRight']),
+      dash: isHeld(['ShiftLeft', 'ShiftRight']),
       teleport: consumePress(['KeyE']),
     };
 

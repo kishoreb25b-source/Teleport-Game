@@ -36,6 +36,10 @@ export function consumePress(codes) {
   return false;
 }
 
+export function isHeld(codes) {
+  return codes.some((code) => held.has(code));
+}
+
 export function clearInput() {
   pressed.clear();
   held.clear();

@@ -41,6 +41,18 @@
   - Verified `js/renderer.js` syntax and exports, and confirmed no jump functionality, new obstacles, or breaking changes were introduced.
 - **Remaining Issues:** None known.
 
+## Phase 12 – Player Movement System (Hold-to-Dash)
+- **Files Inspected:** `js/player.js`, `js/input.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
+- **Files Modified:** `js/input.js`, `js/main.js`, `js/player.js`, `docs/PHASE-LOG.md`
+- **Movement Improvements:**
+  - Added `isHeld(codes)` in `js/input.js` and wired `isHeld(['ShiftLeft', 'ShiftRight'])` in `js/main.js` for continuous hold-to-dash.
+  - Updated `js/player.js` so holding `ShiftLeft` or `ShiftRight` maintains `1.85× baseSpeed` continuously, plays `playDash()` once on press, and smoothly eases `currentSpeed` back to `baseSpeed` when released.
+  - `held` is cleared on `keyup`, `blur`, `visibilitychange`, and `pauseGame()`, preventing stuck dash states.
+- **Tests Performed & Actual Results:**
+  - Verified `createPlayer()` and `updatePlayer()` in `js/player.js` with `dt` clamping in `js/main.js`.
+  - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
+- **Remaining Issues:** None known.
+
 ## Phase 11 – Keyboard Controls
 - **Files Inspected:** `js/input.js`, `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/input.js`, `js/main.js`, `docs/PHASE-LOG.md`
@@ -52,6 +64,18 @@
 - **Tests Performed & Actual Results:**
   - Verified `E` and `ShiftLeft`/`ShiftRight` are only consumed when `gameState === 'PLAYING'`.
   - Verified no Space/jump functionality or duplicate input systems exist.
+- **Remaining Issues:** None known.
+
+## Phase 12 – Player Movement System (Hold-to-Dash)
+- **Files Inspected:** `js/player.js`, `js/input.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
+- **Files Modified:** `js/input.js`, `js/main.js`, `js/player.js`, `docs/PHASE-LOG.md`
+- **Movement Improvements:**
+  - Added `isHeld(codes)` in `js/input.js` and wired `isHeld(['ShiftLeft', 'ShiftRight'])` in `js/main.js` for continuous hold-to-dash.
+  - Updated `js/player.js` so holding `ShiftLeft` or `ShiftRight` maintains `1.85× baseSpeed` continuously, plays `playDash()` once on press, and smoothly eases `currentSpeed` back to `baseSpeed` when released.
+  - `held` is cleared on `keyup`, `blur`, `visibilitychange`, and `pauseGame()`, preventing stuck dash states.
+- **Tests Performed & Actual Results:**
+  - Verified `createPlayer()` and `updatePlayer()` in `js/player.js` with `dt` clamping in `js/main.js`.
+  - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
 - **Remaining Issues:** None known.
 
 ## Phase 10 – Futuristic Runner Character Design
@@ -66,6 +90,18 @@
   - Verified `drawRunner()` uses existing `player.x`, `player.y`, `player.w`, `player.h`, `player.surface`, and `player.dashTimer` without altering movement, collision, or controls.
 - **Remaining Issues:** None known.
 
+## Phase 12 – Player Movement System (Hold-to-Dash)
+- **Files Inspected:** `js/player.js`, `js/input.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
+- **Files Modified:** `js/input.js`, `js/main.js`, `js/player.js`, `docs/PHASE-LOG.md`
+- **Movement Improvements:**
+  - Added `isHeld(codes)` in `js/input.js` and wired `isHeld(['ShiftLeft', 'ShiftRight'])` in `js/main.js` for continuous hold-to-dash.
+  - Updated `js/player.js` so holding `ShiftLeft` or `ShiftRight` maintains `1.85× baseSpeed` continuously, plays `playDash()` once on press, and smoothly eases `currentSpeed` back to `baseSpeed` when released.
+  - `held` is cleared on `keyup`, `blur`, `visibilitychange`, and `pauseGame()`, preventing stuck dash states.
+- **Tests Performed & Actual Results:**
+  - Verified `createPlayer()` and `updatePlayer()` in `js/player.js` with `dt` clamping in `js/main.js`.
+  - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
+- **Remaining Issues:** None known.
+
 ## Phase 11 – Keyboard Controls
 - **Files Inspected:** `js/input.js`, `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/input.js`, `js/main.js`, `docs/PHASE-LOG.md`
@@ -77,6 +113,18 @@
 - **Tests Performed & Actual Results:**
   - Verified `E` and `ShiftLeft`/`ShiftRight` are only consumed when `gameState === 'PLAYING'`.
   - Verified no Space/jump functionality or duplicate input systems exist.
+- **Remaining Issues:** None known.
+
+## Phase 12 – Player Movement System (Hold-to-Dash)
+- **Files Inspected:** `js/player.js`, `js/input.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
+- **Files Modified:** `js/input.js`, `js/main.js`, `js/player.js`, `docs/PHASE-LOG.md`
+- **Movement Improvements:**
+  - Added `isHeld(codes)` in `js/input.js` and wired `isHeld(['ShiftLeft', 'ShiftRight'])` in `js/main.js` for continuous hold-to-dash.
+  - Updated `js/player.js` so holding `ShiftLeft` or `ShiftRight` maintains `1.85× baseSpeed` continuously, plays `playDash()` once on press, and smoothly eases `currentSpeed` back to `baseSpeed` when released.
+  - `held` is cleared on `keyup`, `blur`, `visibilitychange`, and `pauseGame()`, preventing stuck dash states.
+- **Tests Performed & Actual Results:**
+  - Verified `createPlayer()` and `updatePlayer()` in `js/player.js` with `dt` clamping in `js/main.js`.
+  - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
 - **Remaining Issues:** None known.
 
 ## Phase 7 – Level Selection System
@@ -92,6 +140,18 @@
   - Verified existing `LEVELS` data, `E` teleport, `Shift` dash, and audio remain intact.
 - **Remaining Issues:** None known.
 
+## Phase 12 – Player Movement System (Hold-to-Dash)
+- **Files Inspected:** `js/player.js`, `js/input.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
+- **Files Modified:** `js/input.js`, `js/main.js`, `js/player.js`, `docs/PHASE-LOG.md`
+- **Movement Improvements:**
+  - Added `isHeld(codes)` in `js/input.js` and wired `isHeld(['ShiftLeft', 'ShiftRight'])` in `js/main.js` for continuous hold-to-dash.
+  - Updated `js/player.js` so holding `ShiftLeft` or `ShiftRight` maintains `1.85× baseSpeed` continuously, plays `playDash()` once on press, and smoothly eases `currentSpeed` back to `baseSpeed` when released.
+  - `held` is cleared on `keyup`, `blur`, `visibilitychange`, and `pauseGame()`, preventing stuck dash states.
+- **Tests Performed & Actual Results:**
+  - Verified `createPlayer()` and `updatePlayer()` in `js/player.js` with `dt` clamping in `js/main.js`.
+  - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
+- **Remaining Issues:** None known.
+
 ## Phase 11 – Keyboard Controls
 - **Files Inspected:** `js/input.js`, `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/input.js`, `js/main.js`, `docs/PHASE-LOG.md`
@@ -103,6 +163,18 @@
 - **Tests Performed & Actual Results:**
   - Verified `E` and `ShiftLeft`/`ShiftRight` are only consumed when `gameState === 'PLAYING'`.
   - Verified no Space/jump functionality or duplicate input systems exist.
+- **Remaining Issues:** None known.
+
+## Phase 12 – Player Movement System (Hold-to-Dash)
+- **Files Inspected:** `js/player.js`, `js/input.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
+- **Files Modified:** `js/input.js`, `js/main.js`, `js/player.js`, `docs/PHASE-LOG.md`
+- **Movement Improvements:**
+  - Added `isHeld(codes)` in `js/input.js` and wired `isHeld(['ShiftLeft', 'ShiftRight'])` in `js/main.js` for continuous hold-to-dash.
+  - Updated `js/player.js` so holding `ShiftLeft` or `ShiftRight` maintains `1.85× baseSpeed` continuously, plays `playDash()` once on press, and smoothly eases `currentSpeed` back to `baseSpeed` when released.
+  - `held` is cleared on `keyup`, `blur`, `visibilitychange`, and `pauseGame()`, preventing stuck dash states.
+- **Tests Performed & Actual Results:**
+  - Verified `createPlayer()` and `updatePlayer()` in `js/player.js` with `dt` clamping in `js/main.js`.
+  - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
 - **Remaining Issues:** None known.
 
 ## Phase 10 – Futuristic Runner Character Design
@@ -117,6 +189,18 @@
   - Verified `drawRunner()` uses existing `player.x`, `player.y`, `player.w`, `player.h`, `player.surface`, and `player.dashTimer` without altering movement, collision, or controls.
 - **Remaining Issues:** None known.
 
+## Phase 12 – Player Movement System (Hold-to-Dash)
+- **Files Inspected:** `js/player.js`, `js/input.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
+- **Files Modified:** `js/input.js`, `js/main.js`, `js/player.js`, `docs/PHASE-LOG.md`
+- **Movement Improvements:**
+  - Added `isHeld(codes)` in `js/input.js` and wired `isHeld(['ShiftLeft', 'ShiftRight'])` in `js/main.js` for continuous hold-to-dash.
+  - Updated `js/player.js` so holding `ShiftLeft` or `ShiftRight` maintains `1.85× baseSpeed` continuously, plays `playDash()` once on press, and smoothly eases `currentSpeed` back to `baseSpeed` when released.
+  - `held` is cleared on `keyup`, `blur`, `visibilitychange`, and `pauseGame()`, preventing stuck dash states.
+- **Tests Performed & Actual Results:**
+  - Verified `createPlayer()` and `updatePlayer()` in `js/player.js` with `dt` clamping in `js/main.js`.
+  - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
+- **Remaining Issues:** None known.
+
 ## Phase 11 – Keyboard Controls
 - **Files Inspected:** `js/input.js`, `js/player.js`, `js/main.js`, `js/renderer.js`
 - **Files Modified:** `js/input.js`, `js/main.js`, `docs/PHASE-LOG.md`
@@ -128,6 +212,18 @@
 - **Tests Performed & Actual Results:**
   - Verified `E` and `ShiftLeft`/`ShiftRight` are only consumed when `gameState === 'PLAYING'`.
   - Verified no Space/jump functionality or duplicate input systems exist.
+- **Remaining Issues:** None known.
+
+## Phase 12 – Player Movement System (Hold-to-Dash)
+- **Files Inspected:** `js/player.js`, `js/input.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
+- **Files Modified:** `js/input.js`, `js/main.js`, `js/player.js`, `docs/PHASE-LOG.md`
+- **Movement Improvements:**
+  - Added `isHeld(codes)` in `js/input.js` and wired `isHeld(['ShiftLeft', 'ShiftRight'])` in `js/main.js` for continuous hold-to-dash.
+  - Updated `js/player.js` so holding `ShiftLeft` or `ShiftRight` maintains `1.85× baseSpeed` continuously, plays `playDash()` once on press, and smoothly eases `currentSpeed` back to `baseSpeed` when released.
+  - `held` is cleared on `keyup`, `blur`, `visibilitychange`, and `pauseGame()`, preventing stuck dash states.
+- **Tests Performed & Actual Results:**
+  - Verified `createPlayer()` and `updatePlayer()` in `js/player.js` with `dt` clamping in `js/main.js`.
+  - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
 - **Remaining Issues:** None known.
 
 ## Phase 8 – Persistent Player Progression

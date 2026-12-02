@@ -19,6 +19,7 @@ export function createPlayer(speed) {
     h,
     vy: 0,
     baseSpeed: speed,
+    currentSpeed: speed,
     surface: 'floor',
     grounded: true,
     dashTimer: 0,
@@ -30,18 +31,16 @@ export function createPlayer(speed) {
 
 export function updatePlayer(player, dt, actions, obstacles) {
   // Cooldowns
-  if (player.dashTimer > 0) player.dashTimer = Math.max(0, player.dashTimer - dt);
-  if (player.dashCooldown > 0) player.dashCooldown = Math.max(0, player.dashCooldown - dt);
   if (player.teleportCooldown > 0) player.teleportCooldown = Math.max(0, player.teleportCooldown - dt);
   if (player.teleportEffect) {
     player.teleportEffect.timer -= dt;
     if (player.teleportEffect.timer <= 0) player.teleportEffect = null;
   }
 
-  // Dash (Shift)
-  if (actions.dash && player.dashCooldown <= 0) {
-    player.dashTimer = 0.18;
-    player.dashCooldown = 0.7;
+  // Hold-to-Dash (ShiftLeft / ShiftRight)
+  const wasDashing = player.dashTimer > 0;
+  player.dashTimer = actions.dash ? 1 : 0;
+  if (!wasDashing && actions.dash) {
     playDash();
   }
 
@@ -71,9 +70,14 @@ export function updatePlayer(player, dt, actions, obstacles) {
     }
   }
 
-  // Automatic forward running
-  const speedMultiplier = player.dashTimer > 0 ? 1.85 : 1;
-  player.x += player.baseSpeed * speedMultiplier * dt;
+  // Automatic forward running with smooth post-dash speed restoration
+  const targetSpeed = player.dashTimer > 0 ? player.baseSpeed * 1.85 : player.baseSpeed;
+  if (player.dashTimer > 0) {
+    player.currentSpeed = targetSpeed;
+  } else {
+    player.currentSpeed += (targetSpeed - player.currentSpeed) * Math.min(1, dt * 14);
+  }
+  player.x += player.currentSpeed * dt;
 
   // Gravity toward current surface
   const gravity = 1650;
