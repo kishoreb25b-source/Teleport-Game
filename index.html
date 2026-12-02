@@ -14,14 +14,8 @@
       <h1 class="game-title">TELEPORT DASH</h1>
       <p class="subtitle">Welcome, Ninja! Enter your name to begin.</p>
       <form id="form-profile" class="menu-actions">
-        <input
-          id="input-player-name"
-          class="input-name"
-          type="text"
-          maxlength="16"
-          placeholder="Ninja Name"
-          autocomplete="off"
-        />
+        <input id="input-player-name" class="input-name" type="text" maxlength="16" placeholder="Name-player"
+          autocomplete="off" />
         <button type="submit" class="btn btn-primary">Save &amp; Continue</button>
       </form>
     </section>
@@ -29,12 +23,19 @@
     <section id="screen-menu" class="screen">
       <h1 class="game-title">TELEPORT DASH</h1>
       <p class="player-badge">Player: <span id="menu-player-name">Ninja</span></p>
-      <p class="subtitle">Space: Jump &nbsp;|&nbsp; Shift: Dash &nbsp;|&nbsp; E: Teleport</p>
       <div class="menu-actions">
-        <button id="btn-play" class="btn btn-primary">Play</button>
-        <button id="btn-change-name" class="btn btn-secondary">Change Name</button>
-        <button id="btn-sound-menu" class="btn btn-secondary">Sound: ON</button>
+        <button id="btn-play" class="btn btn-primary">PLAY</button>
+        <button id="btn-level-select" class="btn btn-secondary">LEVEL SELECT</button>
+        <button id="btn-settings" class="btn btn-secondary">SETTINGS</button>
       </div>
+    </section>
+
+    <section id="screen-settings" class="screen">
+      <h2>Settings</h2>
+      <div class="menu-actions">
+        <button id="btn-sound-settings" class="btn btn-primary">Sound: ON</button>
+      </div>
+      <button id="btn-back-from-settings" class="btn btn-back">Back</button>
     </section>
 
     <section id="screen-difficulty" class="screen">

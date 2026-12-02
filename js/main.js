@@ -9,6 +9,7 @@ const PROFILE_KEY = 'teleport_dash_player_name';
 const screens = {
   profile: document.getElementById('screen-profile'),
   menu: document.getElementById('screen-menu'),
+  settings: document.getElementById('screen-settings'),
   difficulty: document.getElementById('screen-difficulty'),
   levels: document.getElementById('screen-levels'),
   game: document.getElementById('screen-game'),
@@ -33,7 +34,7 @@ const hudTimer = document.getElementById('hud-timer');
 const winStats = document.getElementById('win-stats');
 const levelList = document.getElementById('level-list');
 const levelSelectHeading = document.getElementById('level-select-heading');
-const btnSoundMenu = document.getElementById('btn-sound-menu');
+const btnSoundSettings = document.getElementById('btn-sound-settings');
 const btnSoundGame = document.getElementById('btn-sound-game');
 
 let gameState = 'MENU';
@@ -57,7 +58,7 @@ function hideOverlays() {
 function toggleSound() {
   setMuted(!isMuted());
   const label = `Sound: ${isMuted() ? 'OFF' : 'ON'}`;
-  btnSoundMenu.textContent = label;
+  btnSoundSettings.textContent = label;
   btnSoundGame.textContent = label;
 }
 
@@ -186,13 +187,8 @@ function applyPlayerName(name) {
 
 function initProfile() {
   const saved = localStorage.getItem(PROFILE_KEY);
-  if (saved && saved.trim()) {
-    applyPlayerName(saved);
-    showScreen('menu');
-  } else {
-    applyPlayerName('Ninja');
-    showScreen('profile');
-  }
+  applyPlayerName(saved || 'Ninja');
+  showScreen('profile');
 }
 
 // Wire UI
@@ -206,15 +202,11 @@ formProfile.addEventListener('submit', (e) => {
   showScreen('menu');
 });
 
-document.getElementById('btn-change-name').addEventListener('click', () => {
-  const saved = localStorage.getItem(PROFILE_KEY) || '';
-  inputPlayerName.value = saved === 'Ninja' ? '' : saved;
-  showScreen('profile');
-  inputPlayerName.focus();
-});
-
-document.getElementById('btn-play').addEventListener('click', () => showScreen('difficulty'));
-btnSoundMenu.addEventListener('click', toggleSound);
+document.getElementById('btn-play').addEventListener('click', () => startLevel(LEVELS[0]));
+document.getElementById('btn-level-select').addEventListener('click', () => showScreen('difficulty'));
+document.getElementById('btn-settings').addEventListener('click', () => showScreen('settings'));
+document.getElementById('btn-back-from-settings').addEventListener('click', () => showScreen('menu'));
+btnSoundSettings.addEventListener('click', toggleSound);
 btnSoundGame.addEventListener('click', toggleSound);
 document.getElementById('btn-back-to-menu').addEventListener('click', () => showScreen('menu'));
 document.getElementById('btn-back-to-difficulty').addEventListener('click', () => showScreen('difficulty'));
