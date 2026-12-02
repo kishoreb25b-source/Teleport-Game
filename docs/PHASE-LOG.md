@@ -22,3 +22,10 @@
 ## Phase 6 – Game Audio System
 - **Files:** `js/audio.js`, `js/main.js`, `docs/PHASE-LOG.md`
 - **Summary:** Added Web Audio API SFX (teleport, dash, collision, game over, win, menu click) and `localStorage` persistence (`teleport_dash_muted`) for Sound ON/OFF.
+
+## Verification & Cleanup (Phases 1–6)
+- Verified `docs/` contains only `docs/PHASE-LOG.md` (no separate phase READMEs).
+- Verified all `import`/`export` statements across `js/*.js` match with zero missing or unused imports.
+- Verified zero `jump` references remain; controls are strictly `E` (Teleport) and `Shift` (Dash).
+- Verified player-name input starts empty and saved names persist in `localStorage` without hardcoded names.
+- Verified Sound ON/OFF persists in `localStorage`.
