@@ -1,4 +1,10 @@
-const PROGRESS_KEY = 'teleport_dash_progress';
+const LEGACY_PROGRESS_KEY = 'teleport_dash_progress';
+let currentProgressKey = `${LEGACY_PROGRESS_KEY}_ninja`;
+
+export function setPlayerProgressKey(name) {
+  const normalized = (name || '').trim().toLowerCase().replace(/[^a-z0-9_-]/g, '_') || 'ninja';
+  currentProgressKey = `${LEGACY_PROGRESS_KEY}_${normalized}`;
+}
 
 export const FLOOR_Y = 470;
 export const CEILING_Y = 70;
@@ -119,7 +125,14 @@ export function getObstacleRect(obs) {
 export function loadProgress() {
   let data = { unlockedIds: [1], completedIds: [], bestScores: {} };
   try {
-    const raw = localStorage.getItem(PROGRESS_KEY);
+    let raw = localStorage.getItem(currentProgressKey);
+    if (!raw) {
+      const legacy = localStorage.getItem(LEGACY_PROGRESS_KEY);
+      if (legacy) {
+        raw = legacy;
+        localStorage.setItem(currentProgressKey, legacy);
+      }
+    }
     if (raw) {
       const parsed = JSON.parse(raw);
       if (parsed && Array.isArray(parsed.unlockedIds) && Array.isArray(parsed.completedIds)) {
@@ -137,6 +150,7 @@ export function loadProgress() {
   LEVELS.forEach((level) => {
     level.unlocked = data.unlockedIds.includes(level.id);
     level.completed = data.completedIds.includes(level.id);
+    level.bestScore = data.bestScores[level.id] || 0;
   });
 
   return data;
@@ -156,7 +170,7 @@ export function markLevelCompleted(levelId, score = 0) {
   }
 
   try {
-    localStorage.setItem(PROGRESS_KEY, JSON.stringify(data));
+    localStorage.setItem(currentProgressKey, JSON.stringify(data));
   } catch {
     // Ignore storage quota errors
   }
@@ -174,7 +188,7 @@ export function updateBestScore(levelId, score) {
   if (!data.bestScores[levelId] || score > data.bestScores[levelId]) {
     data.bestScores[levelId] = score;
     try {
-      localStorage.setItem(PROGRESS_KEY, JSON.stringify(data));
+      localStorage.setItem(currentProgressKey, JSON.stringify(data));
     } catch {
       // Ignore storage quota errors
     }

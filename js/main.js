@@ -1,4 +1,4 @@
-import { LEVELS, getObstacleRect, loadProgress, markLevelCompleted, getBestScore, updateBestScore } from './levels.js';
+import { LEVELS, getObstacleRect, setPlayerProgressKey, loadProgress, markLevelCompleted, getBestScore, updateBestScore } from './levels.js';
 import { createPlayer, updatePlayer, rectsOverlap } from './player.js';
 import { initInput, consumePress, isHeld, clearInput } from './input.js';
 import { initAudio, setMuted, isMuted, startAmbience, stopAmbience, playHit, playGameOver, playWin, playMenuClick, playJumpscare } from './audio.js';
@@ -90,7 +90,7 @@ function openLevelSelect() {
     card.innerHTML = `
       <span class="level-card-num">Level ${level.id}</span>
       <span class="level-card-name">${level.name}</span>
-      <span class="level-card-name">${status}</span>
+      <span class="level-card-name">${status} | Best: ${level.bestScore || 0}</span>
     `;
 
     if (level.unlocked) {
@@ -237,9 +237,10 @@ function loop(now) {
       gameState = 'WIN';
       playWin();
       markLevelCompleted(currentLevel.id, score);
-      hudBestScore.textContent = `Best: ${getBestScore(currentLevel.id)}`;
+      const best = getBestScore(currentLevel.id);
+      hudBestScore.textContent = `Best: ${best}`;
       const next = LEVELS.find((l) => l.id === currentLevel.id + 1);
-      winStats.textContent = `Score: ${score} | Time: ${elapsed.toFixed(1)}s`;
+      winStats.textContent = `Score: ${score} | Time: ${elapsed.toFixed(1)}s | Best: ${best}`;
       document.getElementById('btn-next-level').style.display = next ? 'block' : 'none';
       overlays.win.classList.add('active');
     }
@@ -257,6 +258,8 @@ function applyPlayerName(name) {
   menuPlayerName.textContent = clean;
   hudPlayerName.textContent = clean;
   inputPlayerName.value = clean === 'Ninja' ? '' : clean;
+  setPlayerProgressKey(clean);
+  loadProgress();
   return clean;
 }
 
