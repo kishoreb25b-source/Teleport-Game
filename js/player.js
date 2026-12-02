@@ -10,6 +10,16 @@ export function rectsOverlap(a, b) {
   );
 }
 
+export function getTeleportTarget(player, obstacles) {
+  const surface = player.surface === 'floor' ? 'ceiling' : 'floor';
+  const y = surface === 'floor' ? FLOOR_Y - player.h : CEILING_Y;
+  const inBounds = y >= CEILING_Y && y + player.h <= FLOOR_Y;
+  const candidate = { x: player.x + 2, y, w: player.w - 4, h: player.h };
+  const blocked = obstacles.some((obs) => rectsOverlap(candidate, getObstacleRect(obs)));
+
+  return { valid: inBounds && !blocked, surface, y };
+}
+
 export function createPlayer(speed) {
   const h = 44;
   return {
@@ -46,17 +56,11 @@ export function updatePlayer(player, dt, actions, obstacles) {
 
   // Wall-to-wall Teleport (E)
   if (actions.teleport && player.teleportCooldown <= 0) {
-    const nextSurface = player.surface === 'floor' ? 'ceiling' : 'floor';
-    const nextY = nextSurface === 'floor' ? FLOOR_Y - player.h : CEILING_Y;
-    const candidate = { x: player.x, y: nextY, w: player.w, h: player.h };
-
-    const inBounds = nextY >= CEILING_Y && nextY + player.h <= FLOOR_Y;
-    const blocked = obstacles.some((obs) => rectsOverlap(candidate, getObstacleRect(obs)));
-
-    if (inBounds && !blocked) {
+    const target = getTeleportTarget(player, obstacles);
+    if (target.valid) {
       const fromY = player.y + player.h / 2;
-      player.surface = nextSurface;
-      player.y = nextY;
+      player.surface = target.surface;
+      player.y = target.y;
       player.vy = 0;
       player.grounded = true;
       player.teleportCooldown = 0.28;

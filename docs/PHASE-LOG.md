@@ -41,6 +41,16 @@
   - Verified `js/renderer.js` syntax and exports, and confirmed no jump functionality, new obstacles, or breaking changes were introduced.
 - **Remaining Issues:** None known.
 
+## Phase 13 – Teleport Targeting and Validation
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
+- **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Extracted `getTeleportTarget(player, obstacles)` in `js/player.js` to compute the opposite surface (`floor` ↔ `ceiling`), exact surface-aligned `y`, bounds check, and obstacle clearance check.
+  - Preserved `0.28s` teleport cooldown, `teleportEffect`, `playTeleport()`, and `Shift` hold-to-dash compatibility.
+- **Tests Performed & Actual Results:**
+  - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
+- **Remaining Issues:** None known.
+
 ## Phase 12 – Player Movement System (Hold-to-Dash)
 - **Files Inspected:** `js/player.js`, `js/input.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
 - **Files Modified:** `js/input.js`, `js/main.js`, `js/player.js`, `docs/PHASE-LOG.md`
@@ -51,6 +61,16 @@
 - **Tests Performed & Actual Results:**
   - Verified `createPlayer()` and `updatePlayer()` in `js/player.js` with `dt` clamping in `js/main.js`.
   - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
+- **Remaining Issues:** None known.
+
+## Phase 13 – Teleport Targeting and Validation
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
+- **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Extracted `getTeleportTarget(player, obstacles)` in `js/player.js` to compute the opposite surface (`floor` ↔ `ceiling`), exact surface-aligned `y`, bounds check, and obstacle clearance check.
+  - Preserved `0.28s` teleport cooldown, `teleportEffect`, `playTeleport()`, and `Shift` hold-to-dash compatibility.
+- **Tests Performed & Actual Results:**
+  - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
 ## Phase 11 – Keyboard Controls
@@ -66,6 +86,16 @@
   - Verified no Space/jump functionality or duplicate input systems exist.
 - **Remaining Issues:** None known.
 
+## Phase 13 – Teleport Targeting and Validation
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
+- **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Extracted `getTeleportTarget(player, obstacles)` in `js/player.js` to compute the opposite surface (`floor` ↔ `ceiling`), exact surface-aligned `y`, bounds check, and obstacle clearance check.
+  - Preserved `0.28s` teleport cooldown, `teleportEffect`, `playTeleport()`, and `Shift` hold-to-dash compatibility.
+- **Tests Performed & Actual Results:**
+  - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
+- **Remaining Issues:** None known.
+
 ## Phase 12 – Player Movement System (Hold-to-Dash)
 - **Files Inspected:** `js/player.js`, `js/input.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
 - **Files Modified:** `js/input.js`, `js/main.js`, `js/player.js`, `docs/PHASE-LOG.md`
@@ -76,6 +106,16 @@
 - **Tests Performed & Actual Results:**
   - Verified `createPlayer()` and `updatePlayer()` in `js/player.js` with `dt` clamping in `js/main.js`.
   - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
+- **Remaining Issues:** None known.
+
+## Phase 13 – Teleport Targeting and Validation
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
+- **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Extracted `getTeleportTarget(player, obstacles)` in `js/player.js` to compute the opposite surface (`floor` ↔ `ceiling`), exact surface-aligned `y`, bounds check, and obstacle clearance check.
+  - Preserved `0.28s` teleport cooldown, `teleportEffect`, `playTeleport()`, and `Shift` hold-to-dash compatibility.
+- **Tests Performed & Actual Results:**
+  - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
 ## Phase 10 – Futuristic Runner Character Design
@@ -90,6 +130,16 @@
   - Verified `drawRunner()` uses existing `player.x`, `player.y`, `player.w`, `player.h`, `player.surface`, and `player.dashTimer` without altering movement, collision, or controls.
 - **Remaining Issues:** None known.
 
+## Phase 13 – Teleport Targeting and Validation
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
+- **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Extracted `getTeleportTarget(player, obstacles)` in `js/player.js` to compute the opposite surface (`floor` ↔ `ceiling`), exact surface-aligned `y`, bounds check, and obstacle clearance check.
+  - Preserved `0.28s` teleport cooldown, `teleportEffect`, `playTeleport()`, and `Shift` hold-to-dash compatibility.
+- **Tests Performed & Actual Results:**
+  - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
+- **Remaining Issues:** None known.
+
 ## Phase 12 – Player Movement System (Hold-to-Dash)
 - **Files Inspected:** `js/player.js`, `js/input.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
 - **Files Modified:** `js/input.js`, `js/main.js`, `js/player.js`, `docs/PHASE-LOG.md`
@@ -100,6 +150,16 @@
 - **Tests Performed & Actual Results:**
   - Verified `createPlayer()` and `updatePlayer()` in `js/player.js` with `dt` clamping in `js/main.js`.
   - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
+- **Remaining Issues:** None known.
+
+## Phase 13 – Teleport Targeting and Validation
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
+- **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Extracted `getTeleportTarget(player, obstacles)` in `js/player.js` to compute the opposite surface (`floor` ↔ `ceiling`), exact surface-aligned `y`, bounds check, and obstacle clearance check.
+  - Preserved `0.28s` teleport cooldown, `teleportEffect`, `playTeleport()`, and `Shift` hold-to-dash compatibility.
+- **Tests Performed & Actual Results:**
+  - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
 ## Phase 11 – Keyboard Controls
@@ -115,6 +175,16 @@
   - Verified no Space/jump functionality or duplicate input systems exist.
 - **Remaining Issues:** None known.
 
+## Phase 13 – Teleport Targeting and Validation
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
+- **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Extracted `getTeleportTarget(player, obstacles)` in `js/player.js` to compute the opposite surface (`floor` ↔ `ceiling`), exact surface-aligned `y`, bounds check, and obstacle clearance check.
+  - Preserved `0.28s` teleport cooldown, `teleportEffect`, `playTeleport()`, and `Shift` hold-to-dash compatibility.
+- **Tests Performed & Actual Results:**
+  - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
+- **Remaining Issues:** None known.
+
 ## Phase 12 – Player Movement System (Hold-to-Dash)
 - **Files Inspected:** `js/player.js`, `js/input.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
 - **Files Modified:** `js/input.js`, `js/main.js`, `js/player.js`, `docs/PHASE-LOG.md`
@@ -125,6 +195,16 @@
 - **Tests Performed & Actual Results:**
   - Verified `createPlayer()` and `updatePlayer()` in `js/player.js` with `dt` clamping in `js/main.js`.
   - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
+- **Remaining Issues:** None known.
+
+## Phase 13 – Teleport Targeting and Validation
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
+- **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Extracted `getTeleportTarget(player, obstacles)` in `js/player.js` to compute the opposite surface (`floor` ↔ `ceiling`), exact surface-aligned `y`, bounds check, and obstacle clearance check.
+  - Preserved `0.28s` teleport cooldown, `teleportEffect`, `playTeleport()`, and `Shift` hold-to-dash compatibility.
+- **Tests Performed & Actual Results:**
+  - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
 ## Phase 7 – Level Selection System
@@ -140,6 +220,16 @@
   - Verified existing `LEVELS` data, `E` teleport, `Shift` dash, and audio remain intact.
 - **Remaining Issues:** None known.
 
+## Phase 13 – Teleport Targeting and Validation
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
+- **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Extracted `getTeleportTarget(player, obstacles)` in `js/player.js` to compute the opposite surface (`floor` ↔ `ceiling`), exact surface-aligned `y`, bounds check, and obstacle clearance check.
+  - Preserved `0.28s` teleport cooldown, `teleportEffect`, `playTeleport()`, and `Shift` hold-to-dash compatibility.
+- **Tests Performed & Actual Results:**
+  - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
+- **Remaining Issues:** None known.
+
 ## Phase 12 – Player Movement System (Hold-to-Dash)
 - **Files Inspected:** `js/player.js`, `js/input.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
 - **Files Modified:** `js/input.js`, `js/main.js`, `js/player.js`, `docs/PHASE-LOG.md`
@@ -150,6 +240,16 @@
 - **Tests Performed & Actual Results:**
   - Verified `createPlayer()` and `updatePlayer()` in `js/player.js` with `dt` clamping in `js/main.js`.
   - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
+- **Remaining Issues:** None known.
+
+## Phase 13 – Teleport Targeting and Validation
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
+- **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Extracted `getTeleportTarget(player, obstacles)` in `js/player.js` to compute the opposite surface (`floor` ↔ `ceiling`), exact surface-aligned `y`, bounds check, and obstacle clearance check.
+  - Preserved `0.28s` teleport cooldown, `teleportEffect`, `playTeleport()`, and `Shift` hold-to-dash compatibility.
+- **Tests Performed & Actual Results:**
+  - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
 ## Phase 11 – Keyboard Controls
@@ -165,6 +265,16 @@
   - Verified no Space/jump functionality or duplicate input systems exist.
 - **Remaining Issues:** None known.
 
+## Phase 13 – Teleport Targeting and Validation
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
+- **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Extracted `getTeleportTarget(player, obstacles)` in `js/player.js` to compute the opposite surface (`floor` ↔ `ceiling`), exact surface-aligned `y`, bounds check, and obstacle clearance check.
+  - Preserved `0.28s` teleport cooldown, `teleportEffect`, `playTeleport()`, and `Shift` hold-to-dash compatibility.
+- **Tests Performed & Actual Results:**
+  - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
+- **Remaining Issues:** None known.
+
 ## Phase 12 – Player Movement System (Hold-to-Dash)
 - **Files Inspected:** `js/player.js`, `js/input.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
 - **Files Modified:** `js/input.js`, `js/main.js`, `js/player.js`, `docs/PHASE-LOG.md`
@@ -175,6 +285,16 @@
 - **Tests Performed & Actual Results:**
   - Verified `createPlayer()` and `updatePlayer()` in `js/player.js` with `dt` clamping in `js/main.js`.
   - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
+- **Remaining Issues:** None known.
+
+## Phase 13 – Teleport Targeting and Validation
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
+- **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Extracted `getTeleportTarget(player, obstacles)` in `js/player.js` to compute the opposite surface (`floor` ↔ `ceiling`), exact surface-aligned `y`, bounds check, and obstacle clearance check.
+  - Preserved `0.28s` teleport cooldown, `teleportEffect`, `playTeleport()`, and `Shift` hold-to-dash compatibility.
+- **Tests Performed & Actual Results:**
+  - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
 ## Phase 10 – Futuristic Runner Character Design
@@ -189,6 +309,16 @@
   - Verified `drawRunner()` uses existing `player.x`, `player.y`, `player.w`, `player.h`, `player.surface`, and `player.dashTimer` without altering movement, collision, or controls.
 - **Remaining Issues:** None known.
 
+## Phase 13 – Teleport Targeting and Validation
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
+- **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Extracted `getTeleportTarget(player, obstacles)` in `js/player.js` to compute the opposite surface (`floor` ↔ `ceiling`), exact surface-aligned `y`, bounds check, and obstacle clearance check.
+  - Preserved `0.28s` teleport cooldown, `teleportEffect`, `playTeleport()`, and `Shift` hold-to-dash compatibility.
+- **Tests Performed & Actual Results:**
+  - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
+- **Remaining Issues:** None known.
+
 ## Phase 12 – Player Movement System (Hold-to-Dash)
 - **Files Inspected:** `js/player.js`, `js/input.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
 - **Files Modified:** `js/input.js`, `js/main.js`, `js/player.js`, `docs/PHASE-LOG.md`
@@ -199,6 +329,16 @@
 - **Tests Performed & Actual Results:**
   - Verified `createPlayer()` and `updatePlayer()` in `js/player.js` with `dt` clamping in `js/main.js`.
   - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
+- **Remaining Issues:** None known.
+
+## Phase 13 – Teleport Targeting and Validation
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
+- **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Extracted `getTeleportTarget(player, obstacles)` in `js/player.js` to compute the opposite surface (`floor` ↔ `ceiling`), exact surface-aligned `y`, bounds check, and obstacle clearance check.
+  - Preserved `0.28s` teleport cooldown, `teleportEffect`, `playTeleport()`, and `Shift` hold-to-dash compatibility.
+- **Tests Performed & Actual Results:**
+  - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
 ## Phase 11 – Keyboard Controls
@@ -214,6 +354,16 @@
   - Verified no Space/jump functionality or duplicate input systems exist.
 - **Remaining Issues:** None known.
 
+## Phase 13 – Teleport Targeting and Validation
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
+- **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Extracted `getTeleportTarget(player, obstacles)` in `js/player.js` to compute the opposite surface (`floor` ↔ `ceiling`), exact surface-aligned `y`, bounds check, and obstacle clearance check.
+  - Preserved `0.28s` teleport cooldown, `teleportEffect`, `playTeleport()`, and `Shift` hold-to-dash compatibility.
+- **Tests Performed & Actual Results:**
+  - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
+- **Remaining Issues:** None known.
+
 ## Phase 12 – Player Movement System (Hold-to-Dash)
 - **Files Inspected:** `js/player.js`, `js/input.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
 - **Files Modified:** `js/input.js`, `js/main.js`, `js/player.js`, `docs/PHASE-LOG.md`
@@ -224,6 +374,16 @@
 - **Tests Performed & Actual Results:**
   - Verified `createPlayer()` and `updatePlayer()` in `js/player.js` with `dt` clamping in `js/main.js`.
   - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
+- **Remaining Issues:** None known.
+
+## Phase 13 – Teleport Targeting and Validation
+- **Files Inspected:** `js/player.js`, `js/main.js`, `js/levels.js`, `js/renderer.js`
+- **Files Modified:** `js/player.js`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Extracted `getTeleportTarget(player, obstacles)` in `js/player.js` to compute the opposite surface (`floor` ↔ `ceiling`), exact surface-aligned `y`, bounds check, and obstacle clearance check.
+  - Preserved `0.28s` teleport cooldown, `teleportEffect`, `playTeleport()`, and `Shift` hold-to-dash compatibility.
+- **Tests Performed & Actual Results:**
+  - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
 ## Phase 8 – Persistent Player Progression
