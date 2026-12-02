@@ -1,5 +1,5 @@
 import { FLOOR_Y, CEILING_Y, getObstacleRect } from './levels.js';
-import { playDash, playTeleport } from './audio.js';
+import { playDash, playTeleport, playBlocked } from './audio.js';
 
 export function rectsOverlap(a, b) {
   return (
@@ -36,6 +36,7 @@ export function createPlayer(speed) {
     dashCooldown: 0,
     teleportCooldown: 0,
     teleportEffect: null,
+    blockedEffect: null,
   };
 }
 
@@ -46,6 +47,10 @@ export function updatePlayer(player, dt, actions, obstacles) {
     player.teleportEffect.timer -= dt;
     if (player.teleportEffect.timer <= 0) player.teleportEffect = null;
   }
+  if (player.blockedEffect) {
+    player.blockedEffect.timer -= dt;
+    if (player.blockedEffect.timer <= 0) player.blockedEffect = null;
+  }
 
   // Hold-to-Dash (ShiftLeft / ShiftRight)
   const wasDashing = player.dashTimer > 0;
@@ -55,22 +60,37 @@ export function updatePlayer(player, dt, actions, obstacles) {
   }
 
   // Wall-to-wall Teleport (E)
-  if (actions.teleport && player.teleportCooldown <= 0) {
-    const target = getTeleportTarget(player, obstacles);
-    if (target.valid) {
-      const fromY = player.y + player.h / 2;
-      player.surface = target.surface;
-      player.y = target.y;
-      player.vy = 0;
-      player.grounded = true;
-      player.teleportCooldown = 0.28;
-      player.teleportEffect = {
+  if (actions.teleport) {
+    if (player.teleportCooldown <= 0) {
+      const target = getTeleportTarget(player, obstacles);
+      if (target.valid) {
+        const fromY = player.y + player.h / 2;
+        player.surface = target.surface;
+        player.y = target.y;
+        player.vy = 0;
+        player.grounded = true;
+        player.teleportCooldown = 0.28;
+        player.teleportEffect = {
+          x: player.x + player.w / 2,
+          fromY,
+          toY: player.y + player.h / 2,
+          timer: 0.22,
+        };
+        playTeleport();
+      } else {
+        player.blockedEffect = {
+          x: player.x + player.w / 2,
+          y: target.y + player.h / 2,
+          timer: 0.18,
+        };
+        playBlocked();
+      }
+    } else {
+      player.blockedEffect = {
         x: player.x + player.w / 2,
-        fromY,
-        toY: player.y + player.h / 2,
-        timer: 0.22,
+        y: player.y + player.h / 2,
+        timer: 0.14,
       };
-      playTeleport();
     }
   }
 

@@ -153,11 +153,13 @@ h2 {
   width: 100%;
   height: 100%;
   background: #5eead4;
-  transition: background-color 0.1s ease;
+  box-shadow: 0 0 8px rgba(94, 234, 212, 0.6);
+  transition: width 0.06s linear, background-color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .teleport-fill.recharging {
   background: #6366f1;
+  box-shadow: none;
 }
 
 .hud-actions {

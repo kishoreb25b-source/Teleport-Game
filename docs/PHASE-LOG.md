@@ -41,6 +41,18 @@
   - Verified `js/renderer.js` syntax and exports, and confirmed no jump functionality, new obstacles, or breaking changes were introduced.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -49,6 +61,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -63,6 +87,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -71,6 +107,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -83,6 +131,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -91,6 +151,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -105,6 +177,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -113,6 +197,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -125,6 +221,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -133,6 +241,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -147,6 +267,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -155,6 +287,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -167,6 +311,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -175,6 +331,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -189,6 +357,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -197,6 +377,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -209,6 +401,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -217,6 +421,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -231,6 +447,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -239,6 +467,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -251,6 +491,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -259,6 +511,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -273,6 +537,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -281,6 +557,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -293,6 +581,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -301,6 +601,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -315,6 +627,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -323,6 +647,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -335,6 +671,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -343,6 +691,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -357,6 +717,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -365,6 +737,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 12 – Player Movement System (Hold-to-Dash)
@@ -379,6 +763,18 @@
   - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -387,6 +783,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -401,6 +809,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -409,6 +829,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -421,6 +853,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -429,6 +873,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -443,6 +899,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -451,6 +919,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -463,6 +943,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -471,6 +963,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -485,6 +989,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -493,6 +1009,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -505,6 +1033,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -513,6 +1053,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -527,6 +1079,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -535,6 +1099,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -547,6 +1123,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -555,6 +1143,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -569,6 +1169,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -577,6 +1189,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -589,6 +1213,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -597,6 +1233,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -611,6 +1259,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -619,6 +1279,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -631,6 +1303,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -639,6 +1323,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -653,6 +1349,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -661,6 +1369,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -673,6 +1393,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -681,6 +1413,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -695,6 +1439,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -703,6 +1459,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 11 – Keyboard Controls
@@ -718,6 +1486,18 @@
   - Verified no Space/jump functionality or duplicate input systems exist.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -726,6 +1506,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -740,6 +1532,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -748,6 +1552,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -760,6 +1576,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -768,6 +1596,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -782,6 +1622,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -790,6 +1642,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -802,6 +1666,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -810,6 +1686,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -824,6 +1712,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -832,6 +1732,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -844,6 +1756,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -852,6 +1776,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -866,6 +1802,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -874,6 +1822,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -886,6 +1846,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -894,6 +1866,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -908,6 +1892,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -916,6 +1912,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -928,6 +1936,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -936,6 +1956,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -950,6 +1982,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -958,6 +2002,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -970,6 +2026,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -978,6 +2046,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -992,6 +2072,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1000,6 +2092,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -1012,6 +2116,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1020,6 +2136,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -1034,6 +2162,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1042,6 +2182,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 12 – Player Movement System (Hold-to-Dash)
@@ -1056,6 +2208,18 @@
   - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1064,6 +2228,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -1078,6 +2254,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1086,6 +2274,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -1098,6 +2298,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1106,6 +2318,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -1120,6 +2344,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1128,6 +2364,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -1140,6 +2388,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1148,6 +2408,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -1162,6 +2434,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1170,6 +2454,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -1182,6 +2478,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1190,6 +2498,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -1204,6 +2524,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1212,6 +2544,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -1224,6 +2568,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1232,6 +2588,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -1246,6 +2614,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1254,6 +2634,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -1266,6 +2658,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1274,6 +2678,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -1288,6 +2704,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1296,6 +2724,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -1308,6 +2748,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1316,6 +2768,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -1330,6 +2794,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1338,6 +2814,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -1350,6 +2838,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1358,6 +2858,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -1372,6 +2884,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1380,6 +2904,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 10 – Futuristic Runner Character Design
@@ -1394,6 +2930,18 @@
   - Verified `drawRunner()` uses existing `player.x`, `player.y`, `player.w`, `player.h`, `player.surface`, and `player.dashTimer` without altering movement, collision, or controls.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1402,6 +2950,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -1416,6 +2976,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1424,6 +2996,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -1436,6 +3020,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1444,6 +3040,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -1458,6 +3066,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1466,6 +3086,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -1478,6 +3110,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1486,6 +3130,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -1500,6 +3156,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1508,6 +3176,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -1520,6 +3200,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1528,6 +3220,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -1542,6 +3246,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1550,6 +3266,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -1562,6 +3290,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1570,6 +3310,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -1584,6 +3336,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1592,6 +3356,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -1604,6 +3380,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1612,6 +3400,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -1626,6 +3426,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1634,6 +3446,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -1646,6 +3470,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1654,6 +3490,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -1668,6 +3516,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1676,6 +3536,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -1688,6 +3560,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1696,6 +3580,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -1710,6 +3606,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1718,6 +3626,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 12 – Player Movement System (Hold-to-Dash)
@@ -1732,6 +3652,18 @@
   - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1740,6 +3672,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -1754,6 +3698,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1762,6 +3718,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -1774,6 +3742,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1782,6 +3762,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -1796,6 +3788,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1804,6 +3808,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -1816,6 +3832,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1824,6 +3852,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -1838,6 +3878,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1846,6 +3898,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -1858,6 +3922,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1866,6 +3942,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -1880,6 +3968,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1888,6 +3988,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -1900,6 +4012,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1908,6 +4032,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -1922,6 +4058,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1930,6 +4078,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -1942,6 +4102,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1950,6 +4122,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -1964,6 +4148,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1972,6 +4168,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -1984,6 +4192,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -1992,6 +4212,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -2006,6 +4238,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2014,6 +4258,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -2026,6 +4282,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2034,6 +4302,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -2048,6 +4328,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2056,6 +4348,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 11 – Keyboard Controls
@@ -2071,6 +4375,18 @@
   - Verified no Space/jump functionality or duplicate input systems exist.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2079,6 +4395,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -2093,6 +4421,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2101,6 +4441,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -2113,6 +4465,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2121,6 +4485,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -2135,6 +4511,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2143,6 +4531,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -2155,6 +4555,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2163,6 +4575,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -2177,6 +4601,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2185,6 +4621,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -2197,6 +4645,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2205,6 +4665,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -2219,6 +4691,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2227,6 +4711,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -2239,6 +4735,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2247,6 +4755,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -2261,6 +4781,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2269,6 +4801,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -2281,6 +4825,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2289,6 +4845,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -2303,6 +4871,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2311,6 +4891,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -2323,6 +4915,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2331,6 +4935,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -2345,6 +4961,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2353,6 +4981,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -2365,6 +5005,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2373,6 +5025,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -2387,6 +5051,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2395,6 +5071,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 12 – Player Movement System (Hold-to-Dash)
@@ -2409,6 +5097,18 @@
   - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2417,6 +5117,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -2431,6 +5143,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2439,6 +5163,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -2451,6 +5187,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2459,6 +5207,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -2473,6 +5233,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2481,6 +5253,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -2493,6 +5277,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2501,6 +5297,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -2515,6 +5323,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2523,6 +5343,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -2535,6 +5367,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2543,6 +5387,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -2557,6 +5413,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2565,6 +5433,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -2577,6 +5457,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2585,6 +5477,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -2599,6 +5503,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2607,6 +5523,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -2619,6 +5547,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2627,6 +5567,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -2641,6 +5593,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2649,6 +5613,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -2661,6 +5637,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2669,6 +5657,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -2683,6 +5683,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2691,6 +5703,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -2703,6 +5727,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2711,6 +5747,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -2725,6 +5773,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2733,6 +5793,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 7 – Level Selection System
@@ -2748,6 +5820,18 @@
   - Verified existing `LEVELS` data, `E` teleport, `Shift` dash, and audio remain intact.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2756,6 +5840,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -2770,6 +5866,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2778,6 +5886,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -2790,6 +5910,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2798,6 +5930,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -2812,6 +5956,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2820,6 +5976,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -2832,6 +6000,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2840,6 +6020,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -2854,6 +6046,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2862,6 +6066,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -2874,6 +6090,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2882,6 +6110,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -2896,6 +6136,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2904,6 +6156,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -2916,6 +6180,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2924,6 +6200,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -2938,6 +6226,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2946,6 +6246,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -2958,6 +6270,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2966,6 +6290,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -2980,6 +6316,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -2988,6 +6336,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -3000,6 +6360,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3008,6 +6380,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -3022,6 +6406,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3030,6 +6426,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -3042,6 +6450,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3050,6 +6470,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -3064,6 +6496,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3072,6 +6516,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 12 – Player Movement System (Hold-to-Dash)
@@ -3086,6 +6542,18 @@
   - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3094,6 +6562,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -3108,6 +6588,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3116,6 +6608,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -3128,6 +6632,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3136,6 +6652,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -3150,6 +6678,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3158,6 +6698,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -3170,6 +6722,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3178,6 +6742,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -3192,6 +6768,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3200,6 +6788,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -3212,6 +6812,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3220,6 +6832,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -3234,6 +6858,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3242,6 +6878,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -3254,6 +6902,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3262,6 +6922,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -3276,6 +6948,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3284,6 +6968,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -3296,6 +6992,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3304,6 +7012,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -3318,6 +7038,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3326,6 +7058,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -3338,6 +7082,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3346,6 +7102,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -3360,6 +7128,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3368,6 +7148,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -3380,6 +7172,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3388,6 +7192,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -3402,6 +7218,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3410,6 +7238,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 11 – Keyboard Controls
@@ -3425,6 +7265,18 @@
   - Verified no Space/jump functionality or duplicate input systems exist.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3433,6 +7285,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -3447,6 +7311,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3455,6 +7331,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -3467,6 +7355,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3475,6 +7375,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -3489,6 +7401,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3497,6 +7421,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -3509,6 +7445,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3517,6 +7465,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -3531,6 +7491,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3539,6 +7511,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -3551,6 +7535,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3559,6 +7555,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -3573,6 +7581,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3581,6 +7601,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -3593,6 +7625,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3601,6 +7645,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -3615,6 +7671,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3623,6 +7691,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -3635,6 +7715,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3643,6 +7735,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -3657,6 +7761,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3665,6 +7781,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -3677,6 +7805,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3685,6 +7825,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -3699,6 +7851,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3707,6 +7871,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -3719,6 +7895,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3727,6 +7915,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -3741,6 +7941,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3749,6 +7961,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 12 – Player Movement System (Hold-to-Dash)
@@ -3763,6 +7987,18 @@
   - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3771,6 +8007,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -3785,6 +8033,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3793,6 +8053,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -3805,6 +8077,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3813,6 +8097,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -3827,6 +8123,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3835,6 +8143,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -3847,6 +8167,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3855,6 +8187,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -3869,6 +8213,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3877,6 +8233,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -3889,6 +8257,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3897,6 +8277,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -3911,6 +8303,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3919,6 +8323,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -3931,6 +8347,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3939,6 +8367,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -3953,6 +8393,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3961,6 +8413,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -3973,6 +8437,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -3981,6 +8457,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -3995,6 +8483,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4003,6 +8503,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -4015,6 +8527,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4023,6 +8547,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -4037,6 +8573,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4045,6 +8593,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -4057,6 +8617,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4065,6 +8637,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -4079,6 +8663,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4087,6 +8683,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 10 – Futuristic Runner Character Design
@@ -4101,6 +8709,18 @@
   - Verified `drawRunner()` uses existing `player.x`, `player.y`, `player.w`, `player.h`, `player.surface`, and `player.dashTimer` without altering movement, collision, or controls.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4109,6 +8729,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -4123,6 +8755,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4131,6 +8775,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -4143,6 +8799,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4151,6 +8819,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -4165,6 +8845,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4173,6 +8865,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -4185,6 +8889,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4193,6 +8909,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -4207,6 +8935,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4215,6 +8955,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -4227,6 +8979,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4235,6 +8999,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -4249,6 +9025,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4257,6 +9045,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -4269,6 +9069,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4277,6 +9089,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -4291,6 +9115,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4299,6 +9135,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -4311,6 +9159,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4319,6 +9179,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -4333,6 +9205,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4341,6 +9225,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -4353,6 +9249,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4361,6 +9269,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -4375,6 +9295,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4383,6 +9315,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -4395,6 +9339,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4403,6 +9359,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -4417,6 +9385,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4425,6 +9405,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 12 – Player Movement System (Hold-to-Dash)
@@ -4439,6 +9431,18 @@
   - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4447,6 +9451,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -4461,6 +9477,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4469,6 +9497,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -4481,6 +9521,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4489,6 +9541,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -4503,6 +9567,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4511,6 +9587,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -4523,6 +9611,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4531,6 +9631,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -4545,6 +9657,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4553,6 +9677,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -4565,6 +9701,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4573,6 +9721,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -4587,6 +9747,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4595,6 +9767,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -4607,6 +9791,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4615,6 +9811,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -4629,6 +9837,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4637,6 +9857,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -4649,6 +9881,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4657,6 +9901,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -4671,6 +9927,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4679,6 +9947,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -4691,6 +9971,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4699,6 +9991,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -4713,6 +10017,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4721,6 +10037,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -4733,6 +10061,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4741,6 +10081,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -4755,6 +10107,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4763,6 +10127,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 11 – Keyboard Controls
@@ -4778,6 +10154,18 @@
   - Verified no Space/jump functionality or duplicate input systems exist.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4786,6 +10174,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -4800,6 +10200,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4808,6 +10220,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -4820,6 +10244,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4828,6 +10264,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -4842,6 +10290,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4850,6 +10310,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -4862,6 +10334,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4870,6 +10354,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -4884,6 +10380,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4892,6 +10400,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -4904,6 +10424,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4912,6 +10444,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -4926,6 +10470,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4934,6 +10490,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -4946,6 +10514,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4954,6 +10534,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -4968,6 +10560,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4976,6 +10580,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -4988,6 +10604,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -4996,6 +10624,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -5010,6 +10650,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -5018,6 +10670,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -5030,6 +10694,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -5038,6 +10714,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -5052,6 +10740,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -5060,6 +10760,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -5072,6 +10784,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -5080,6 +10804,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -5094,6 +10830,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -5102,6 +10850,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 12 – Player Movement System (Hold-to-Dash)
@@ -5116,6 +10876,18 @@
   - Confirmed no Space/jump, no new obstacles, and no changes to teleport, audio, or progression.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -5124,6 +10896,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -5138,6 +10922,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -5146,6 +10942,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -5158,6 +10966,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -5166,6 +10986,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -5180,6 +11012,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -5188,6 +11032,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -5200,6 +11056,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -5208,6 +11076,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -5222,6 +11102,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -5230,6 +11122,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -5242,6 +11146,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -5250,6 +11166,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -5264,6 +11192,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -5272,6 +11212,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 13 – Teleport Targeting and Validation
@@ -5284,6 +11236,18 @@
   - Verified both floor-to-ceiling and ceiling-to-floor targeting, blocked-destination rejection, and surface alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -5292,6 +11256,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -5306,6 +11282,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -5314,6 +11302,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -5326,6 +11326,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -5334,6 +11346,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -5348,6 +11372,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -5356,6 +11392,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 14 – Floor and Ceiling Detection
@@ -5368,6 +11416,18 @@
   - Verified floor/ceiling contact snapping, boundary clamping, and teleport alignment in `js/player.js`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -5376,6 +11436,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -5390,6 +11462,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -5398,6 +11482,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 15 – Surface Attachment System
@@ -5410,6 +11506,18 @@
   - Verified floor/ceiling attachment, both teleport directions, `Shift` hold-to-dash, and pause/resume behavior.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -5418,6 +11526,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 16 – Teleport Cooldown and Energy System
@@ -5432,6 +11552,18 @@
   - Verified `updateTeleportHud(0)` resets on `startLevel()` and updates every frame in `loop()`.
 - **Remaining Issues:** None known.
 
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
+- **Remaining Issues:** None known.
+
 ## Phase 17 – Teleport Animation & Visual Effects
 - **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `css/styles.css`
 - **Files Modified:** `js/renderer.js`, `docs/PHASE-LOG.md`
@@ -5440,6 +11572,18 @@
   - Zero extra particle allocations; works in both directions (`floor ↔ ceiling`) and preserves `0.28s` cooldown, `Shift` dash, and Phase 16 HUD.
 - **Tests Performed & Actual Results:**
   - Verified `js/renderer.js` uses existing `player.teleportEffect` (`x`, `fromY`, `toY`, `timer`) without modifying physics or controls.
+- **Remaining Issues:** None known.
+
+## Phase 18 – Teleport Feedback & Polish
+- **Files Inspected:** `js/player.js`, `js/renderer.js`, `js/main.js`, `js/audio.js`, `css/styles.css`
+- **Files Modified:** `js/audio.js`, `js/player.js`, `js/renderer.js`, `css/styles.css`, `docs/PHASE-LOG.md`
+- **Changes:**
+  - Added `playBlocked()` in `js/audio.js` for subtle audio feedback when a teleport destination is blocked.
+  - Added `player.blockedEffect` in `js/player.js` and rendered a brief red ring/`X` indicator in `js/renderer.js` when teleport is blocked or cooling down.
+  - Added smooth width/color/glow transitions to `.teleport-fill` in `css/styles.css`.
+  - Preserved `0.28s` cooldown, `E` teleport, `Shift` hold-to-dash, and Phase 16–17 features.
+- **Tests Performed & Actual Results:**
+  - Verified `playBlocked` export/import, `blockedEffect` timer cleanup, and CSS HUD transitions.
 - **Remaining Issues:** None known.
 
 ## Phase 8 – Persistent Player Progression

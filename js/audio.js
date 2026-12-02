@@ -74,3 +74,7 @@ export function playGameOver() {
 export function playWin() {
   playTone(523, 0.14, 'triangle', 0.14, 784);
 }
+
+export function playBlocked() {
+  playTone(130, 0.08, 'square', 0.07, 95);
+}

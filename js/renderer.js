@@ -112,6 +112,24 @@ export function renderGame(ctx, canvas, state) {
     ctx.restore();
   }
 
+  // Blocked / unavailable teleport feedback
+  if (player.blockedEffect) {
+    const fx = player.blockedEffect;
+    const sx = fx.x - cameraX;
+    const alpha = Math.max(0, fx.timer / 0.18);
+    ctx.save();
+    ctx.strokeStyle = `rgba(248, 113, 113, ${alpha})`;
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.arc(sx, fx.y, 16, 0, Math.PI * 2);
+    ctx.moveTo(sx - 7, fx.y - 7);
+    ctx.lineTo(sx + 7, fx.y + 7);
+    ctx.moveTo(sx + 7, fx.y - 7);
+    ctx.lineTo(sx - 7, fx.y + 7);
+    ctx.stroke();
+    ctx.restore();
+  }
+
   // Futuristic Runner character
   const px = player.x - cameraX;
   if (player.teleportEffect) {
