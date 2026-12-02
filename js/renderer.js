@@ -92,6 +92,12 @@ export function renderGame(ctx, canvas, state) {
 
   // Ninja player
   const px = player.x - cameraX;
+  if (player.dashTimer > 0) {
+    ctx.fillStyle = 'rgba(56, 189, 248, 0.28)';
+    ctx.fillRect(px - 22, player.y + 4, player.w, player.h - 8);
+    ctx.fillStyle = 'rgba(56, 189, 248, 0.14)';
+    ctx.fillRect(px - 40, player.y + 8, player.w, player.h - 16);
+  }
   ctx.fillStyle = player.dashTimer > 0 ? '#38bdf8' : '#5eead4';
   ctx.fillRect(px, player.y, player.w, player.h);
   ctx.strokeStyle = '#ffffff';
