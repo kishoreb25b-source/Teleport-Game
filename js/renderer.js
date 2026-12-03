@@ -13,7 +13,7 @@ const PLANETS = [
 ];
 
 export function renderGame(ctx, canvas, state) {
-  const { player, level, cameraX, scareEffect } = state;
+  const { player, level, obstacles, cameraX, scareEffect } = state;
 
   ctx.save();
   if (scareEffect) {
@@ -59,11 +59,19 @@ export function renderGame(ctx, canvas, state) {
   ctx.fillStyle = '#38bdf8';
   ctx.fillRect(0, FLOOR_Y, canvas.width, 4);
 
-  // Obstacles (barrier, spike, drone)
-  level.obstacles.forEach((obs) => {
+  // Obstacles (barrier, spike, drone + dynamic warning)
+  (obstacles || level.obstacles).forEach((obs) => {
     const r = getObstacleRect(obs);
     const sx = r.x - cameraX;
     if (sx + r.w < -20 || sx > canvas.width + 20) return;
+
+    if (obs.state === 'warning' || obs.state === 'moving') {
+      ctx.save();
+      ctx.strokeStyle = obs.state === 'warning' ? '#facc15' : '#fb923c';
+      ctx.lineWidth = 3;
+      ctx.strokeRect(sx - 4, r.y - 4, r.w + 8, r.h + 8);
+      ctx.restore();
+    }
 
     if (obs.type === 'spike') {
       ctx.fillStyle = '#a855f7';

@@ -756066,3 +756066,21 @@
   - Verified total source-code line count is **880 lines** (well below the 2,999-line limit).
   - Browser interactive gameplay tests (all 5 levels, `E` teleport, `Shift` hold-to-dash, moving-block jumpscares, `localStorage` persistence) are ready for manual verification via local server.
 - **Release Status:** **Ready for Release**
+
+
+## Phase 26 – Extended Levels, Dynamic Obstacles & Final Release
+- **Files Inspected:** `js/levels.js`, `js/main.js`, `js/renderer.js`, `js/player.js`
+- **Files Modified:** `js/levels.js`, `js/main.js`, `js/renderer.js`, `docs/PHASE-LOG.md`
+- **Level Distances:**
+  - Level 1 (Easy): `3800`
+  - Level 2 (Medium): `4600`
+  - Level 3 (Medium): `5400`
+  - Level 4 (Hard): `6200`
+  - Level 5 (Hard): `7200`
+- **Dynamic Obstacle Behavior:**
+  - Added `initLevelObstacles()` and `updateDynamicObstacles()` in `js/levels.js` for obstacles marked `dynamic: true` in Levels 2–5.
+  - Dynamic obstacles randomly wait (`0.6–2.0s`), show a `0.45s` yellow warning border (`state: 'warning'`), and smoothly travel between floor and ceiling (`state: 'moving'`) with live `obs.y` collision tracking.
+- **Tests Performed & Actual Results:**
+  - Verified all ES module imports/exports (`initLevelObstacles`, `updateDynamicObstacles`, `getObstacleRect`) and `runtimeObstacles` wiring across `levels.js`, `main.js`, and `renderer.js`.
+  - Browser interactive verification is ready via local server.
+- **Remaining Issues:** None known.

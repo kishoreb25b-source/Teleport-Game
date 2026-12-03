@@ -1,4 +1,4 @@
-import { LEVELS, getObstacleRect, setPlayerProgressKey, loadProgress, markLevelCompleted, getBestScore, updateBestScore } from './levels.js';
+import { LEVELS, getObstacleRect, initLevelObstacles, updateDynamicObstacles, setPlayerProgressKey, loadProgress, markLevelCompleted, getBestScore, updateBestScore } from './levels.js';
 import { createPlayer, updatePlayer, rectsOverlap } from './player.js';
 import { initInput, consumePress, isHeld, clearInput } from './input.js';
 import { initAudio, setMuted, isMuted, startAmbience, stopAmbience, playHit, playGameOver, playWin, playMenuClick, playJumpscare } from './audio.js';
@@ -45,6 +45,7 @@ const btnSoundGame = document.getElementById('btn-sound-game');
 
 let gameState = 'MENU';
 let currentLevel = null;
+let runtimeObstacles = [];
 let player = null;
 let cameraX = 0;
 let elapsed = 0;
@@ -112,6 +113,7 @@ function updateTeleportHud(cooldown) {
 
 function startLevel(level) {
   currentLevel = level;
+  runtimeObstacles = initLevelObstacles(level);
   player = createPlayer(level.speed);
   cameraX = Math.max(0, player.x - 180);
   elapsed = 0;
@@ -184,7 +186,8 @@ function loop(now) {
       teleport: consumePress(['KeyE']),
     };
 
-    updatePlayer(player, dt, actions, currentLevel.obstacles);
+    updateDynamicObstacles(runtimeObstacles, dt);
+    updatePlayer(player, dt, actions, runtimeObstacles);
     cameraX = Math.max(0, player.x - 180);
     elapsed += dt;
     score = Math.floor(player.x / 10 + elapsed * 10);
@@ -229,7 +232,7 @@ function loop(now) {
     }
 
     // Check obstacle collision
-    const hit = currentLevel.obstacles.some((obs) => rectsOverlap(player, getObstacleRect(obs)));
+    const hit = runtimeObstacles.some((obs) => rectsOverlap(player, getObstacleRect(obs)));
     if (hit) {
       gameState = 'LOSE';
       stopAmbience();
@@ -254,7 +257,7 @@ function loop(now) {
   }
 
   if (currentLevel && player) {
-    renderGame(ctx, canvas, { player, level: currentLevel, cameraX, scareEffect });
+    renderGame(ctx, canvas, { player, level: currentLevel, obstacles: runtimeObstacles, cameraX, scareEffect });
   }
 
   animationId = requestAnimationFrame(loop);

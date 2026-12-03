@@ -15,14 +15,18 @@ export const LEVELS = [
     name: 'Level 1 – Easy',
     difficulty: 'easy',
     unlocked: true,
-    speed: 270,
-    goalX: 2400,
+    speed: 340,
+    goalX: 4600,
     obstacles: [
       { x: 520, surface: 'floor', w: 42, h: 52 },
-      { x: 900, surface: 'ceiling', w: 46, h: 56 },
-      { x: 1320, surface: 'floor', w: 48, h: 58 },
-      { x: 1740, surface: 'ceiling', w: 48, h: 58 },
-      { x: 2080, surface: 'floor', w: 44, h: 52 },
+      { x: 940, surface: 'ceiling', w: 46, h: 56 },
+      { x: 1380, surface: 'floor', w: 48, h: 58 },
+      { x: 1840, surface: 'ceiling', w: 48, h: 58 },
+      { x: 2300, surface: 'floor', w: 46, h: 54 },
+      { x: 2780, surface: 'ceiling', w: 48, h: 56 },
+      { x: 3260, surface: 'floor', w: 46, h: 54 },
+      { x: 3760, surface: 'ceiling', w: 48, h: 56 },
+      { x: 4200, surface: 'floor', w: 46, h: 54 },
     ],
   },
   {
@@ -30,17 +34,21 @@ export const LEVELS = [
     name: 'Level 2 – Medium',
     difficulty: 'medium',
     unlocked: false,
-    speed: 310,
-    goalX: 2800,
-    scares: [{ x: 1020, variant: 'eye' }, { x: 2050, variant: 'fangs' }],
+    speed: 390,
+    goalX: 5600,
+    scares: [{ x: 1400, variant: 'eye' }, { x: 3500, variant: 'fangs' }],
     obstacles: [
       { x: 480, surface: 'floor', w: 44, h: 56 },
-      { x: 820, surface: 'ceiling', w: 50, h: 64, type: 'spike' },
-      { x: 1180, surface: 'floor', w: 52, h: 64 },
-      { x: 1520, surface: 'floor', w: 46, h: 56, type: 'drone' },
-      { x: 1860, surface: 'ceiling', w: 52, h: 64 },
-      { x: 2240, surface: 'floor', w: 54, h: 64, type: 'spike' },
-      { x: 2520, surface: 'ceiling', w: 48, h: 56 },
+      { x: 880, surface: 'ceiling', w: 50, h: 64, type: 'spike' },
+      { x: 1300, surface: 'floor', w: 50, h: 62, dynamic: true, moveSpeed: 240 },
+      { x: 1760, surface: 'floor', w: 46, h: 56, type: 'drone' },
+      { x: 2220, surface: 'ceiling', w: 52, h: 64 },
+      { x: 2700, surface: 'floor', w: 54, h: 64, type: 'spike' },
+      { x: 3200, surface: 'ceiling', w: 50, h: 62, dynamic: true, moveSpeed: 260 },
+      { x: 3720, surface: 'floor', w: 50, h: 60 },
+      { x: 4180, surface: 'ceiling', w: 48, h: 56 },
+      { x: 4680, surface: 'floor', w: 50, h: 60, type: 'spike' },
+      { x: 5160, surface: 'ceiling', w: 48, h: 58 },
     ],
   },
   {
@@ -48,18 +56,23 @@ export const LEVELS = [
     name: 'Level 3 – Medium',
     difficulty: 'medium',
     unlocked: false,
-    speed: 335,
-    goalX: 3000,
-    scares: [{ x: 960, variant: 'fangs' }, { x: 2220, variant: 'eye' }],
+    speed: 430,
+    goalX: 6600,
+    scares: [{ x: 1600, variant: 'fangs' }, { x: 4200, variant: 'eye' }],
     obstacles: [
       { x: 460, surface: 'ceiling', w: 48, h: 60 },
-      { x: 780, surface: 'floor', w: 50, h: 64, type: 'spike' },
-      { x: 1100, surface: 'ceiling', w: 54, h: 66, type: 'drone' },
-      { x: 1440, surface: 'floor', w: 52, h: 64 },
-      { x: 1760, surface: 'ceiling', w: 50, h: 62, type: 'spike' },
-      { x: 2080, surface: 'floor', w: 54, h: 66 },
-      { x: 2420, surface: 'ceiling', w: 54, h: 66, type: 'drone' },
-      { x: 2720, surface: 'floor', w: 48, h: 58 },
+      { x: 860, surface: 'floor', w: 50, h: 64, type: 'spike' },
+      { x: 1280, surface: 'ceiling', w: 54, h: 66, type: 'drone' },
+      { x: 1720, surface: 'floor', w: 52, h: 64, dynamic: true, moveSpeed: 270 },
+      { x: 2180, surface: 'ceiling', w: 50, h: 62, type: 'spike' },
+      { x: 2640, surface: 'floor', w: 54, h: 66 },
+      { x: 3120, surface: 'ceiling', w: 54, h: 66, dynamic: true, moveSpeed: 290 },
+      { x: 3600, surface: 'floor', w: 52, h: 64, type: 'drone' },
+      { x: 4100, surface: 'ceiling', w: 52, h: 64, dynamic: true, moveSpeed: 280 },
+      { x: 4600, surface: 'floor', w: 50, h: 60 },
+      { x: 5080, surface: 'ceiling', w: 48, h: 58 },
+      { x: 5600, surface: 'floor', w: 52, h: 62, type: 'spike' },
+      { x: 6120, surface: 'ceiling', w: 50, h: 60 },
     ],
   },
   {
@@ -67,22 +80,28 @@ export const LEVELS = [
     name: 'Level 4 – Hard',
     difficulty: 'hard',
     unlocked: false,
-    speed: 370,
-    goalX: 3300,
+    speed: 470,
+    goalX: 7600,
     scares: [
-      { x: 1150, variant: 'eye', moving: true },
-      { x: 2100, variant: 'fangs', moving: true },
+      { x: 1500, variant: 'eye', moving: true },
+      { x: 4200, variant: 'fangs', moving: true },
     ],
     obstacles: [
       { x: 450, surface: 'floor', w: 48, h: 64 },
-      { x: 730, surface: 'ceiling', w: 52, h: 68 },
-      { x: 1020, surface: 'floor', w: 54, h: 68 },
-      { x: 1310, surface: 'ceiling', w: 52, h: 68 },
-      { x: 1620, surface: 'floor', w: 56, h: 70 },
-      { x: 1930, surface: 'ceiling', w: 54, h: 70 },
-      { x: 2240, surface: 'floor', w: 54, h: 68 },
-      { x: 2560, surface: 'ceiling', w: 56, h: 70 },
-      { x: 2900, surface: 'floor', w: 52, h: 66 },
+      { x: 820, surface: 'ceiling', w: 52, h: 68, type: 'spike' },
+      { x: 1220, surface: 'floor', w: 54, h: 68, dynamic: true, moveSpeed: 300 },
+      { x: 1640, surface: 'ceiling', w: 52, h: 68 },
+      { x: 2080, surface: 'floor', w: 56, h: 70, type: 'drone' },
+      { x: 2520, surface: 'ceiling', w: 54, h: 70, dynamic: true, moveSpeed: 320 },
+      { x: 2980, surface: 'floor', w: 54, h: 68, type: 'spike' },
+      { x: 3460, surface: 'ceiling', w: 56, h: 70, dynamic: true, moveSpeed: 310 },
+      { x: 3960, surface: 'floor', w: 54, h: 68 },
+      { x: 4460, surface: 'ceiling', w: 54, h: 68, dynamic: true, moveSpeed: 330 },
+      { x: 4980, surface: 'floor', w: 54, h: 68, type: 'drone' },
+      { x: 5520, surface: 'ceiling', w: 52, h: 66 },
+      { x: 6080, surface: 'floor', w: 54, h: 68, type: 'spike' },
+      { x: 6640, surface: 'ceiling', w: 54, h: 68 },
+      { x: 7140, surface: 'floor', w: 52, h: 66 },
     ],
   },
   {
@@ -90,25 +109,31 @@ export const LEVELS = [
     name: 'Level 5 – Hard',
     difficulty: 'hard',
     unlocked: false,
-    speed: 400,
-    goalX: 3600,
+    speed: 520,
+    goalX: 8800,
     scares: [
-      { x: 1050, variant: 'fangs', moving: true },
-      { x: 1950, variant: 'eye', moving: true },
-      { x: 2800, variant: 'fangs', moving: true },
+      { x: 1400, variant: 'fangs', moving: true },
+      { x: 4000, variant: 'eye', moving: true },
+      { x: 6600, variant: 'fangs', moving: true },
     ],
     obstacles: [
       { x: 440, surface: 'floor', w: 50, h: 68 },
-      { x: 700, surface: 'ceiling', w: 54, h: 72 },
-      { x: 960, surface: 'floor', w: 54, h: 72 },
-      { x: 1230, surface: 'ceiling', w: 56, h: 72 },
-      { x: 1510, surface: 'floor', w: 56, h: 72 },
-      { x: 1790, surface: 'ceiling', w: 56, h: 72 },
-      { x: 2080, surface: 'floor', w: 58, h: 74 },
-      { x: 2370, surface: 'ceiling', w: 58, h: 74 },
-      { x: 2670, surface: 'floor', w: 56, h: 72 },
-      { x: 2980, surface: 'ceiling', w: 56, h: 72 },
-      { x: 3280, surface: 'floor', w: 52, h: 68 },
+      { x: 800, surface: 'ceiling', w: 54, h: 72, type: 'spike' },
+      { x: 1180, surface: 'floor', w: 54, h: 72, dynamic: true, moveSpeed: 330 },
+      { x: 1580, surface: 'ceiling', w: 56, h: 72, type: 'drone' },
+      { x: 2000, surface: 'floor', w: 56, h: 72, dynamic: true, moveSpeed: 340 },
+      { x: 2440, surface: 'ceiling', w: 56, h: 72 },
+      { x: 2880, surface: 'floor', w: 58, h: 74, type: 'spike' },
+      { x: 3340, surface: 'ceiling', w: 58, h: 74, dynamic: true, moveSpeed: 350 },
+      { x: 3820, surface: 'floor', w: 56, h: 72, type: 'drone' },
+      { x: 4300, surface: 'ceiling', w: 56, h: 72, dynamic: true, moveSpeed: 340 },
+      { x: 4800, surface: 'floor', w: 56, h: 72 },
+      { x: 5300, surface: 'ceiling', w: 56, h: 72, dynamic: true, moveSpeed: 360 },
+      { x: 5820, surface: 'floor', w: 56, h: 72, type: 'spike' },
+      { x: 6360, surface: 'ceiling', w: 54, h: 70 },
+      { x: 6900, surface: 'floor', w: 56, h: 72, type: 'drone' },
+      { x: 7460, surface: 'ceiling', w: 56, h: 72, type: 'spike' },
+      { x: 8020, surface: 'floor', w: 54, h: 70 },
     ],
   },
 ];
@@ -118,8 +143,50 @@ export function getLevelsByDifficulty(difficulty) {
 }
 
 export function getObstacleRect(obs) {
-  const y = obs.surface === 'floor' ? FLOOR_Y - obs.h : CEILING_Y;
+  const y = typeof obs.y === 'number'
+    ? obs.y
+    : (obs.surface === 'floor' ? FLOOR_Y - obs.h : CEILING_Y);
   return { x: obs.x, y, w: obs.w, h: obs.h };
+}
+
+export function initLevelObstacles(level) {
+  return level.obstacles.map((obs) => ({
+    ...obs,
+    y: obs.surface === 'floor' ? FLOOR_Y - obs.h : CEILING_Y,
+    state: 'idle',
+    waitTimer: 0.6 + Math.random() * 1.4,
+    warnTimer: 0,
+    targetY: obs.surface === 'floor' ? FLOOR_Y - obs.h : CEILING_Y,
+    moveSpeed: obs.moveSpeed || 280,
+  }));
+}
+
+export function updateDynamicObstacles(obstacles, dt) {
+  obstacles.forEach((obs) => {
+    if (!obs.dynamic) return;
+    if (obs.state === 'idle') {
+      obs.waitTimer -= dt;
+      if (obs.waitTimer <= 0) {
+        obs.state = 'warning';
+        obs.warnTimer = 0.45;
+        obs.targetY = obs.surface === 'floor' ? CEILING_Y : FLOOR_Y - obs.h;
+      }
+    } else if (obs.state === 'warning') {
+      obs.warnTimer -= dt;
+      if (obs.warnTimer <= 0) {
+        obs.state = 'moving';
+      }
+    } else if (obs.state === 'moving') {
+      const dir = obs.targetY > obs.y ? 1 : -1;
+      obs.y += dir * obs.moveSpeed * dt;
+      if ((dir > 0 && obs.y >= obs.targetY) || (dir < 0 && obs.y <= obs.targetY)) {
+        obs.y = obs.targetY;
+        obs.surface = obs.surface === 'floor' ? 'ceiling' : 'floor';
+        obs.state = 'idle';
+        obs.waitTimer = 0.7 + Math.random() * 1.5;
+      }
+    }
+  });
 }
 
 export function loadProgress() {
